@@ -13,7 +13,7 @@ import {
 // Historical recurring revenue baseline ≈ $5M/month (estimated from KFI BI data).
 // Seasonal index applied based on typical manufacturing/CPG buy patterns.
 
-const TODAY = '2026-11-23'
+const TODAY = '2026-12-01'
 const TODAY_D = new Date(TODAY)
 
 // Stage-based credibility filter — only "credible" opps count toward Go Get
@@ -44,7 +44,7 @@ const SEASONAL = {
 }
 const RECURRING_BASE = 5000000  // $5M/month baseline
 
-const MONTHS_FWD = ['Nov','Dec','Jan','Feb','Mar']
+const MONTHS_FWD = ['Dec','Jan','Feb','Mar','Apr']
 const MONTH_NUMS = {Nov:11,Dec:12,Jan:1,Feb:2,Mar:3}
 
 function getMonthLabel(closeDate) {

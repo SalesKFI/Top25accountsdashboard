@@ -239,9 +239,9 @@ const LOST_2026 = [
 
 const EIGHT_REPS = ["Rebecca Krueger","Matt Olsen","Geoff Petrangelo","Kent Buckingham","Vonn McQuiston","Mariano Lobos","Jake Heinecke","Jack Subel"]
 const ALL_REPS   = [...EIGHT_REPS, 'Other']
-const MONTHS     = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov']
-const MONTH_NUM  = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11}
-const MONTH_FULL = {Jan:'January',Feb:'February',Mar:'March',Apr:'April',May:'May',Jun:'June',Jul:'July',Aug:'August',Sep:'September',Oct:'October',Nov:'November'}
+const MONTHS     = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+const MONTH_NUM  = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12}
+const MONTH_FULL = {Jan:'January',Feb:'February',Mar:'March',Apr:'April',May:'May',Jun:'June',Jul:'July',Aug:'August',Sep:'September',Oct:'October',Nov:'November',Dec:'December'}
 
 const REP_COLORS = {
   'Rebecca Krueger':'#19315b','Matt Olsen':'#2d6bb5','Geoff Petrangelo':'#5b4fb5',
@@ -276,6 +276,11 @@ const TABS = [
   { id:'patterns',  label:'Win/Loss Intel' },
   { id:'deals',     label:'All Deals'      },
   {month:'Nov',rep:'Jack Subel', account:'Cameron International Corporation - SLB Group', name:'SLB IAD669 E-House Package', amount:72000000, lr:'KFI Technical Capabilities', fb:'Package included processes and products not suited for KFI.'},
+  // Dec (closed Nov 30)
+  {month:'Dec',rep:'Rebecca Krueger', account:'PackIQ - P3',                           name:'Auxiliary Axle Rack SR200214/-201',                   amount:90000,   lr:'Price',                fb:'$25k (~4.5%) too high.'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'4G North America Ingenieria',            name:'Automotive Steel Rack Modification',                  amount:30000,   lr:'Below Vol/Profitability',fb:'Cannot meet December delivery date and not worth our time. RK'},
+  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 33006681',              amount:108928,  lr:'Production Lead Time',  fb:'Customer cannot wait 6-8 weeks to ship.'},
+  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 30006675',              amount:183388,  lr:'Production Lead Time',  fb:'Customer purchased from competition - our lead time 6-8 weeks was too long.'},
 ]
 
 export default function TabLostDeals() {

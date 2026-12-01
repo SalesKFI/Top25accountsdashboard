@@ -41,6 +41,7 @@ const HISTORY = [
   { week: 'Nov 9',  wtdM: 50.4,  activeM: 391.0, engaged: 177, acts: 1176, newOpps: 3,  winRate: 39.3 },
   { week: 'Nov 16', wtdM: 50.4,  activeM: 421.1, engaged: 177, acts: 1190, newOpps: 5,  winRate: 39.3 },
   { week: 'Nov 23', wtdM: 50.4,  activeM: 419.1, engaged: 177, acts: 40954, newOpps: 3,  winRate: 39.3 },
+  { week: 'Dec 1',  wtdM: 50.4,  activeM: 418.4, engaged: 177, acts: 6417,  newOpps: 2,  winRate: 39.3 },
 ]
 
 const STAGE_ORDER = ['Request for Information','Concept','Business Case','Design','Quote','Prototype','Purchase Order / Awarded','Production']
@@ -64,7 +65,7 @@ const STAGE_INDEX = Object.fromEntries(STAGE_ORDER.map((s,i) => [s,i]))
 
 const short = rep => rep.split(' ')[0][0] + '. ' + rep.split(' ').slice(-1)[0]
 const daysBetween = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5)
-const TODAY = '2026-11-23'
+const TODAY = '2026-12-01'
 
 export default function TabPipeline({ setActiveTab }) {
   const [activeRep, setActiveRep] = useState('All')
