@@ -27,7 +27,7 @@ export const REP_DATA = {
     "n_targets": 27,
     "never": 0,
     "penetration": 100.0,
-    "days_since": 1,
+    "days_since": 0,
     "last_act": "2026-12-07",
     "monthly": {
       "1": 45,
@@ -128,8 +128,8 @@ export const REP_DATA = {
     "n_targets": 32,
     "never": 1,
     "penetration": 96.9,
-    "days_since": 1,
-    "last_act": "2026-12-07",
+    "days_since": 3,
+    "last_act": "2026-12-04",
     "monthly": {
       "1": 18,
       "2": 24,
@@ -231,7 +231,7 @@ export const REP_DATA = {
     "n_targets": 6,
     "never": 1,
     "penetration": 83.3,
-    "days_since": 7,
+    "days_since": 6,
     "last_act": "2026-12-01",
     "monthly": {
       "1": 0,
@@ -280,7 +280,7 @@ export const REP_DATA = {
     "n_targets": 14,
     "never": 0,
     "penetration": 100.0,
-    "days_since": 1,
+    "days_since": 0,
     "last_act": "2026-12-07",
     "monthly": {
       "1": 8,
@@ -381,8 +381,8 @@ export const REP_DATA = {
     "n_targets": 11,
     "never": 2,
     "penetration": 81.8,
-    "days_since": 29,
-    "last_act": "2026-11-09",
+    "days_since": 12,
+    "last_act": "2026-11-25",
     "monthly": {
       "1": 20,
       "2": 30,
@@ -403,56 +403,50 @@ export const REP_DATA = {
     "recent_acts": [
       {
         "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "CoreCivic",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Texas Disposal Systems",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
+        "subject": "Call",
         "account": "United Rentals",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Ace Hardware Corporation",
         "type": "Call"
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-25",
         "subject": "Call",
-        "account": "Sunbelt Rentals - Chicago",
+        "account": "Texas Disposal Systems",
         "type": "Call"
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-25",
+        "subject": "Call",
+        "account": "Westlake",
+        "type": "Call"
+      },
+      {
+        "date": "2026-11-25",
         "subject": "Call",
         "account": "Environmental Metal Works",
         "type": "Call"
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-11-25",
         "subject": "Call",
-        "account": "United Rentals",
+        "account": "CoreCivic",
         "type": "Call"
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "subject": "Call",
-        "account": "Sanmina Corporation",
+        "account": "American Woodmark Corp",
         "type": "Call"
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-11-09",
         "subject": "Call",
-        "account": "Rehrig Pacific Company",
+        "account": "General Mills",
+        "type": "Call"
+      },
+      {
+        "date": "2026-11-09",
+        "subject": "Call",
+        "account": "Westlake",
         "type": "Call"
       }
     ]
@@ -467,8 +461,8 @@ export const REP_DATA = {
     "n_targets": 20,
     "never": 0,
     "penetration": 100.0,
-    "days_since": 4,
-    "last_act": "2026-12-04",
+    "days_since": 0,
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 3200,
       "2": 3800,
@@ -568,7 +562,7 @@ export const REP_DATA = {
     "n_targets": 30,
     "never": 3,
     "penetration": 90.0,
-    "days_since": 1,
+    "days_since": 0,
     "last_act": "2026-12-07",
     "monthly": {
       "1": 2,
@@ -673,7 +667,7 @@ export const REP_DATA = {
     "n_targets": 12,
     "never": 1,
     "penetration": 91.7,
-    "days_since": 1,
+    "days_since": 0,
     "last_act": "2026-12-07",
     "monthly": {
       "1": 4,
@@ -3562,7 +3556,7 @@ export const TOP25_STATUS = {
 
 export const FINDINGS = [
   {"sev":"HIGH","rep":"Eric Cin","finding":"Eric Cin: Last active Dec 1 (7d). 5/6 = 83.3% — FCA USA still never contacted. Pipeline $29.6M with 12 opps. Activity count: 1 YTD — critically low.","action":"Contact FCA USA immediately. Ford P736 Drop-In $9.6M — advance from Design. Activity logging critical."},
-  {"sev":"HIGH","rep":"Vonn McQuiston","finding":"Vonn McQuiston: Last active Nov 9 — 29 days inactive. 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M.","action":"29 days without activity — CRITICAL. Contact Iowa Park and Mustang Extreme this week. EMW $3M closes Dec 18."},
+  {"sev":"HIGH","rep":"Vonn McQuiston","finding":"Vonn McQuiston: Last active Nov 25 (12d). 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M. 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M.","action":"12 days without activity. Contact Iowa Park and Mustang Extreme this week. EMW Roll Off Lid $3M closes Dec 18."},
   {"sev":"POSITIVE","rep":"Jack Subel","finding":"Jack Subel: Last active Dec 7 (1d). 11/12 = 91.7% — Kubota (1 of 2 records) never contacted. SLB Lifting Skids close extended to Jan 29. SLB WBT $24M BC past due Dec 1. Pipeline $52.2M with 8 opps.","action":"SLB WBT $24M past due Dec 1 — confirm status. Contact Kubota record 1."},
   {"sev":"POSITIVE","rep":"Jake Heinecke","finding":"Jake Heinecke: Last active Dec 7 (1d). 27/30 = 90% — Goodwill, Petco, Tyson Foods HQ never contacted. +Food Lion Network $32.5M RFI (new this week). TJXX DC6 $4.9M Quote due Dec 11. Pipeline $53.9M with 23 opps.","action":"TJXX DC6 $4.9M closes Dec 11. Food Lion $32.5M — qualify this week. Contact Goodwill, Petco, Tyson Foods HQ."},
   {"sev":"POSITIVE","rep":"Kent Buckingham","finding":"Kent Buckingham: Last active Dec 7 (1d). 14/14 = 100%. Nordstrom $719.8K due Dec 30. Stephen Gould $20K and Schutz IBC $25K due Dec 20. Pipeline $1.6M.","action":"Nordstrom $719.8K due Dec 30 — confirm order. Schutz $25K and Stephen Gould $20K due Dec 20."},
