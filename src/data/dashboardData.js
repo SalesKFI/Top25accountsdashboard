@@ -554,9 +554,9 @@ export const REP_DATA = {
   },
   "Jake Heinecke": {
     "n_acts": 286,
-    "n_opps": 23,
+    "n_opps": 22,
     "pipe": 14196992,
-    "total_pipe": 53935992,
+    "total_pipe": 54235992,
     "n_accts": 27,
     "accts": [],
     "n_targets": 30,
@@ -975,16 +975,25 @@ export const ALL_OPPS = {
   ],
   "Jake Heinecke": [
     {
+      "name": "Food Lion Network GS GMA Pallet",
+      "account": "Food Lion - Delhaize Inc HQ",
+      "stage": "Request for Information",
+      "amount": 32500000,
+      "prob": 0,
+      "close": "2027-06-04",
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
       "name": "TJXX DC6 Tall Lip",
       "account": "TJX Companies",
       "stage": "Quote",
       "amount": 4920000,
       "prob": 0,
-      "close": "2026-11-27",
+      "close": "2026-12-11",
       "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
     {
       "name": "AdaptaPak DC6 Sleeve Insert/Lid",
       "account": "TriEnda Holdings",
@@ -992,10 +1001,9 @@ export const ALL_OPPS = {
       "amount": 4000000,
       "prob": 0,
       "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "WIP 17oz CSD Bottle Tray",
       "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
@@ -1003,10 +1011,9 @@ export const ALL_OPPS = {
       "amount": 3000000,
       "prob": 0,
       "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "Target HQ DC6 Pallet",
       "account": "Target HQ",
@@ -1015,9 +1022,8 @@ export const ALL_OPPS = {
       "prob": 0,
       "close": "2027-02-26",
       "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
     {
       "name": "Mytra Warehouse Cell Tray",
       "account": "Mytra AI",
@@ -1025,10 +1031,9 @@ export const ALL_OPPS = {
       "amount": 2000000,
       "prob": 0,
       "close": "2027-01-29",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "DC6 Automation Pallet",
       "account": "TriEnda Holdings",
@@ -1036,10 +1041,9 @@ export const ALL_OPPS = {
       "amount": 1000000,
       "prob": 0,
       "close": "2026-12-11",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "DC6 TJX Pallet",
       "account": "TJX - Canada",
@@ -1048,9 +1052,8 @@ export const ALL_OPPS = {
       "prob": 0,
       "close": "2026-12-31",
       "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
     {
       "name": "Niagara - 20oz Body Armor / 20oz Powerade Wip Tray",
       "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
@@ -1058,32 +1061,19 @@ export const ALL_OPPS = {
       "amount": 713502,
       "prob": 0,
       "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "Niagara - 12oz V3F Tray ReOrder",
       "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
       "stage": "Quote",
       "amount": 633490,
       "prob": 0,
-      "close": "2026-11-27",
+      "close": "2027-01-08",
       "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Swire Coca Cola - Bulkhead Spacers / Void Panels",
-      "account": "Swire Coca Cola USA",
-      "stage": "Request for Sample",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2027-01-22",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
     {
       "name": "Niagara - 22oz Square bottle WIP tray",
       "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
@@ -1091,32 +1081,9 @@ export const ALL_OPPS = {
       "amount": 348000,
       "prob": 0,
       "close": "2027-01-08",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Niagara - THF 20oz Wip Tray",
-      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-      "stage": "Business Case",
-      "amount": 300000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Niagara - NHF 16oz/12oz WIP Tray",
-      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-      "stage": "Business Case",
-      "amount": 300000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "Bulkhead Spacer - Agropur",
       "account": "Agropur",
@@ -1125,9 +1092,38 @@ export const ALL_OPPS = {
       "prob": 0,
       "close": "2026-12-11",
       "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
+    {
+      "name": "Niagara - NHF 16oz/12oz WIP Tray",
+      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
+      "stage": "Business Case",
+      "amount": 300000,
+      "prob": 0,
+      "close": "2026-12-31",
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
+      "name": "Niagara - THF 20oz Wip Tray",
+      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
+      "stage": "Business Case",
+      "amount": 300000,
+      "prob": 0,
+      "close": "2026-12-31",
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
+      "name": "Swire Coca Cola - Bulkhead Spacers / Void Panels",
+      "account": "Swire Coca Cola USA",
+      "stage": "Request for Sample",
+      "amount": 200000,
+      "prob": 0,
+      "close": "2027-01-22",
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "AdaptaPak with Casters",
       "account": "Aldi - HQ",
@@ -1135,10 +1131,9 @@ export const ALL_OPPS = {
       "amount": 200000,
       "prob": 0,
       "close": "2027-01-01",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "Goodwill Colorado - BigPak",
       "account": "Goodwill Colorado",
@@ -1146,10 +1141,9 @@ export const ALL_OPPS = {
       "amount": 132000,
       "prob": 0,
       "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
+      "rt": "Existing Material Handling",
+      "active": true
+},
     {
       "name": "Greystone Delivery Cart",
       "account": "Greystone",
@@ -1158,31 +1152,8 @@ export const ALL_OPPS = {
       "prob": 0,
       "close": "2026-12-31",
       "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "JM Smuckers Drum Pallet Void 48x96x4",
-      "account": "JM Smucker",
-      "stage": "QEC",
-      "amount": 50000,
-      "prob": 0,
-      "close": "2026-12-04",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Frito Lays BigPak 40x48B SP",
-      "account": "Frito Lay - Texas",
-      "stage": "Business Case",
-      "amount": 50000,
-      "prob": 0,
-      "close": "2026-11-20",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
+      "active": true
+},
     {
       "name": "JBS Tough Pallet 2 CHEP",
       "account": "JBS Worthington MN",
@@ -1190,10 +1161,39 @@ export const ALL_OPPS = {
       "amount": 50000,
       "prob": 0,
       "close": "2027-01-29",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    }
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
+      "name": "JM Smuckers Drum Pallet Void 48x96x4",
+      "account": "JM Smucker",
+      "stage": "QEC",
+      "amount": 50000,
+      "prob": 0,
+      "close": "2026-12-18",
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
+      "name": "Frito Lays BigPak 40x48B SP",
+      "account": "Frito Lay - Texas",
+      "stage": "Business Case",
+      "amount": 50000,
+      "prob": 0,
+      "close": "2026-12-18",
+      "rt": "Existing Material Handling",
+      "active": true
+},
+    {
+      "name": "Harcros Chemicals Inc - Bulkhead Spacers",
+      "account": "Harcros Chemicals Inc",
+      "stage": "Request for Information",
+      "amount": 39000,
+      "prob": 0,
+      "close": "2026-12-31",
+      "rt": "Existing Material Handling",
+      "active": true
+}
   ],
   "Kent Buckingham": [
     {
