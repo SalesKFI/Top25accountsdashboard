@@ -3,7 +3,7 @@
 // Target lists sourced LIVE from Salesforce: Account/Lead Rating = "Top 25 Target"
 // Activities sourced LIVE from Salesforce: Task object, Status = Completed, YTD 2026
 
-export const REPORT_DATE = "December 1, 2026";
+export const REPORT_DATE = "December 7, 2026";
 
 export const REPS = [
   "Rebecca Krueger",
@@ -18,17 +18,17 @@ export const REPS = [
 
 export const REP_DATA = {
   "Rebecca Krueger": {
-    "n_acts": 2066,
-    "n_opps": 50,
+    "n_acts": 1403,
+    "n_opps": 52,
     "pipe": 21964908,
-    "total_pipe": 24964908,
+    "total_pipe": 25211908,
     "n_accts": 27,
     "accts": [],
     "n_targets": 27,
     "never": 0,
     "penetration": 100.0,
     "days_since": 1,
-    "last_act": "2026-11-30",
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 45,
       "2": 82,
@@ -45,91 +45,91 @@ export const REP_DATA = {
     "never_list": [],
     "recent_acts": [
       {
-        "date": "2026-11-30",
-        "subject": "Activity logged",
-        "account": "Cummins Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-30",
-        "subject": "Activity logged",
-        "account": "Daimler Purchasing",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-30",
-        "subject": "Activity logged",
-        "account": "Lear Corporation",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-27",
-        "subject": "Activity logged",
-        "account": "Honda Development and Manufacturing",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-26",
-        "subject": "Activity logged",
-        "account": "Magna Powertrain USA",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Meritor",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Volvo Car USA",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Toyota Motor Manufacturing Kentucky",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-20",
+        "date": "2026-12-07",
         "subject": "Activity logged",
         "account": "Clarios, LLC",
         "type": "Task"
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-12-07",
         "subject": "Activity logged",
-        "account": "PackIQ - P3",
+        "account": "Daimler Purchasing",
         "type": "Task"
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-12-07",
         "subject": "Activity logged",
-        "account": "Flex-N-Gate",
+        "account": "Lear Corporation",
         "type": "Task"
       },
       {
-        "date": "2026-11-11",
+        "date": "2026-12-06",
         "subject": "Activity logged",
-        "account": "Fixx Energy, LLC (AESC)",
+        "account": "Benteler - P3",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-06",
+        "subject": "Activity logged",
+        "account": "Bmw Manufacturing, Llc",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-06",
+        "subject": "Activity logged",
+        "account": "Dana Inc.",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-06",
+        "subject": "Activity logged",
+        "account": "Form Energy",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-06",
+        "subject": "Activity logged",
+        "account": "Subaru Of Indiana Automotive",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-06",
+        "subject": "Activity logged",
+        "account": "Yanfeng International",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-04",
+        "subject": "Activity logged",
+        "account": "Cummins Inc.",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-04",
+        "subject": "Activity logged",
+        "account": "Honda Development and Manufacturing",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-04",
+        "subject": "Activity logged",
+        "account": "Meritor",
         "type": "Task"
       }
     ]
   },
   "Matt Olsen": {
-    "n_acts": 605,
-    "n_opps": 14,
+    "n_acts": 482,
+    "n_opps": 13,
     "pipe": 5167074,
-    "total_pipe": 5102344,
+    "total_pipe": 4590965,
     "n_accts": 31,
     "accts": [],
     "n_targets": 32,
     "never": 1,
     "penetration": 96.9,
-    "days_since": 8,
-    "last_act": "2026-11-23",
+    "days_since": 1,
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 18,
       "2": 24,
@@ -148,6 +148,60 @@ export const REP_DATA = {
     ],
     "recent_acts": [
       {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Lucid Motors - P3",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "TESLA",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Thyssenkrupp Mexico Sub 31",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "RIVIAN P3",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-01",
+        "subject": "Activity logged",
+        "account": "Hiho Wheel Mexico - SUB 31",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-01",
+        "subject": "Activity logged",
+        "account": "Thyssenkrupp Mexico P3",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-30",
+        "subject": "Activity logged",
+        "account": "SK Battery America, Inc.",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Rassini",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-24",
+        "subject": "Activity logged",
+        "account": "TREMEC",
+        "type": "Task"
+      },
+      {
         "date": "2026-11-23",
         "subject": "Call - Voicemail",
         "account": "RIVIAN P3",
@@ -156,65 +210,11 @@ export const REP_DATA = {
       {
         "date": "2026-11-19",
         "subject": "Call - Connected",
-        "account": "Redwood Materials",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "Call - Connected",
         "account": "TESLA",
         "type": "Call"
       },
       {
         "date": "2026-11-19",
-        "subject": "Call - Voicemail",
-        "account": "RIVIAN P3",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "Call - Connected",
-        "account": "RIVIAN P3",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-16",
-        "subject": "Call",
-        "account": "TESLA",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-11",
-        "subject": "Call - Voicemail",
-        "account": "TESLA",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-10",
-        "subject": "Call - Connected",
-        "account": "Hiho Wheel Mexico - SUB 31",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-03",
-        "subject": "Call - Connected",
-        "account": "Moment Energy",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-03",
-        "subject": "Call - Connected",
-        "account": "RIVIAN P3",
-        "type": "Call"
-      },
-      {
-        "date": "2026-10-29",
-        "subject": "Call - Connected",
-        "account": "TESLA",
-        "type": "Call"
-      },
-      {
-        "date": "2026-10-22",
         "subject": "Call - Connected",
         "account": "Redwood Materials",
         "type": "Call"
@@ -231,8 +231,8 @@ export const REP_DATA = {
     "n_targets": 6,
     "never": 1,
     "penetration": 83.3,
-    "days_since": 6,
-    "last_act": "2026-11-25",
+    "days_since": 7,
+    "last_act": "2026-12-01",
     "monthly": {
       "1": 0,
       "2": 0,
@@ -251,6 +251,12 @@ export const REP_DATA = {
     ],
     "recent_acts": [
       {
+        "date": "2026-12-01",
+        "subject": "Activity logged",
+        "account": "Ford Customer Service Division - FCSD",
+        "type": "Task"
+      },
+      {
         "date": "2026-11-25",
         "subject": "Activity logged",
         "account": "Ford Customer Service Division - FCSD",
@@ -261,27 +267,21 @@ export const REP_DATA = {
         "subject": "Activity logged",
         "account": "Nissan Motor Corporation P5",
         "type": "Task"
-      },
-      {
-        "date": "2026-11-11",
-        "subject": "Activity logged",
-        "account": "RealTruck",
-        "type": "Task"
       }
     ]
   },
   "Kent Buckingham": {
-    "n_acts": 297,
-    "n_opps": 17,
+    "n_acts": 222,
+    "n_opps": 16,
     "pipe": 1640965,
-    "total_pipe": 1640965,
+    "total_pipe": 1630964,
     "n_accts": 14,
     "accts": [],
     "n_targets": 14,
     "never": 0,
     "penetration": 100.0,
-    "days_since": 6,
-    "last_act": "2026-11-25",
+    "days_since": 1,
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 8,
       "2": 12,
@@ -298,21 +298,45 @@ export const REP_DATA = {
     "never_list": [],
     "recent_acts": [
       {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Stephen Gould Corporation",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Uline",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Veritiv - Wi",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "Berlin Packaging",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "Veritiv Operating Co. (Unisource)",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Graham Packaging Co",
+        "type": "Task"
+      },
+      {
         "date": "2026-11-19",
         "subject": "In-Person Meeting",
         "account": "JLG",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "In-Person Meeting",
-        "account": "Graham Packaging Co",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "In-Person Meeting",
-        "account": "Packaging Corporation of America",
         "type": "Call"
       },
       {
@@ -323,65 +347,41 @@ export const REP_DATA = {
       },
       {
         "date": "2026-11-12",
-        "subject": "Call",
+        "subject": "Activity logged",
         "account": "Crown Packaging",
-        "type": "Call"
+        "type": "Task"
       },
       {
         "date": "2026-11-12",
-        "subject": "In-Person Meeting",
+        "subject": "Activity logged",
         "account": "Packaging Corp of America",
-        "type": "Call"
+        "type": "Task"
       },
       {
-        "date": "2026-11-12",
-        "subject": "Call",
-        "account": "Graham Packaging Co",
-        "type": "Call"
+        "date": "2026-11-10",
+        "subject": "Activity logged",
+        "account": "Stephen Gould Corporation",
+        "type": "Task"
       },
       {
         "date": "2026-11-09",
-        "subject": "Call",
+        "subject": "Activity logged",
         "account": "Berlin Packaging",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-06",
-        "subject": "In-Person Meeting",
-        "account": "Packaging Corporation of America",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-06",
-        "subject": "In-Person Meeting",
-        "account": "The Nelson Company",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-06",
-        "subject": "Call",
-        "account": "Veritiv - Wi",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-02",
-        "subject": "Virtual Meeting",
-        "account": "Ponderosa Packaging Corp",
-        "type": "Call"
+        "type": "Task"
       }
     ]
   },
   "Vonn McQuiston": {
-    "n_acts": 633,
-    "n_opps": 30,
+    "n_acts": 401,
+    "n_opps": 31,
     "pipe": 109807840,
-    "total_pipe": 116837840,
+    "total_pipe": 116887841,
     "n_accts": 9,
     "accts": [],
     "n_targets": 11,
     "never": 2,
     "penetration": 81.8,
-    "days_since": 22,
+    "days_since": 29,
     "last_act": "2026-11-09",
     "monthly": {
       "1": 20,
@@ -402,28 +402,22 @@ export const REP_DATA = {
     ],
     "recent_acts": [
       {
-        "date": "2026-11-10",
-        "subject": "Call",
-        "account": "American Woodmark Corp",
-        "type": "Call"
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "CoreCivic",
+        "type": "Task"
       },
       {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Rehrig Pacific Company",
-        "type": "Call"
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Texas Disposal Systems",
+        "type": "Task"
       },
       {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Environmental Metal Works",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Westlake",
-        "type": "Call"
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "United Rentals",
+        "type": "Task"
       },
       {
         "date": "2026-11-09",
@@ -439,18 +433,6 @@ export const REP_DATA = {
       },
       {
         "date": "2026-11-09",
-        "subject": "Call",
-        "account": "General Mills",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Burns and McDonnell",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-03",
         "subject": "Call",
         "account": "Environmental Metal Works",
         "type": "Call"
@@ -470,23 +452,23 @@ export const REP_DATA = {
       {
         "date": "2026-11-03",
         "subject": "Call",
-        "account": "Ace Hardware Corporation",
+        "account": "Rehrig Pacific Company",
         "type": "Call"
       }
     ]
   },
   "Mariano Lobos": {
-    "n_acts": 2163,
-    "n_opps": 12,
+    "n_acts": 1648,
+    "n_opps": 10,
     "pipe": 1963567,
-    "total_pipe": 6274584,
+    "total_pipe": 4440046,
     "n_accts": 20,
     "accts": [],
     "n_targets": 20,
     "never": 0,
     "penetration": 100.0,
-    "days_since": 1,
-    "last_act": "2026-11-30",
+    "days_since": 4,
+    "last_act": "2026-12-04",
     "monthly": {
       "1": 3200,
       "2": 3800,
@@ -503,15 +485,21 @@ export const REP_DATA = {
     "never_list": [],
     "recent_acts": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-04",
+        "subject": "Activity logged",
+        "account": "DeRemate.com de Mexico",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
         "subject": "Activity logged",
         "account": "GRUPO BIMBO",
         "type": "Task"
       },
       {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "subject": "Activity logged",
-        "account": "DeRemate.com de Mexico",
+        "account": "Danone",
         "type": "Task"
       },
       {
@@ -524,12 +512,6 @@ export const REP_DATA = {
         "date": "2026-11-25",
         "subject": "Activity logged",
         "account": "FORM",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Danone",
         "type": "Task"
       },
       {
@@ -551,43 +533,43 @@ export const REP_DATA = {
         "type": "Email"
       },
       {
-        "date": "2026-11-23",
-        "subject": "Email: FACTURA HIPERPACK FH 563",
-        "account": "HIPERPACK SA DE CV",
-        "type": "Email"
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Gruma",
+        "type": "Task"
       },
       {
-        "date": "2026-11-23",
-        "subject": "Email: RE: IndustrialPallets PO07019",
-        "account": "SODEQUIM SA DE CV",
-        "type": "Email"
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Heineken Mexico",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "Hitachi Astemo Queretaro",
+        "type": "Task"
       },
       {
         "date": "2026-10-27",
         "subject": "Activity logged",
         "account": "Grupo Lala Mexico",
         "type": "Task"
-      },
-      {
-        "date": "2026-10-23",
-        "subject": "Activity logged",
-        "account": "Heineken Mexico",
-        "type": "Task"
       }
     ]
   },
   "Jake Heinecke": {
-    "n_acts": 495,
-    "n_opps": 22,
+    "n_acts": 286,
+    "n_opps": 23,
     "pipe": 14196992,
-    "total_pipe": 21696992,
-    "n_accts": 28,
+    "total_pipe": 53935992,
+    "n_accts": 27,
     "accts": [],
     "n_targets": 30,
-    "never": 2,
-    "penetration": 93.3,
-    "days_since": 8,
-    "last_act": "2026-11-23",
+    "never": 3,
+    "penetration": 90.0,
+    "days_since": 1,
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 2,
       "2": 4,
@@ -603,95 +585,96 @@ export const REP_DATA = {
     },
     "never_list": [
       "Goodwill Colorado",
-      "Petco Animal Supplies"
+      "Petco Animal Supplies",
+      "Tyson Foods (HQ - Springdale, AR)"
     ],
     "recent_acts": [
       {
-        "date": "2026-11-23",
-        "subject": "Email: Niagara Pallet Review",
-        "account": "Niagara Bottling (HQ)",
-        "type": "Email"
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
+        "type": "Task"
       },
       {
-        "date": "2026-11-23",
-        "subject": "Email: Aldi TRDA Update",
-        "account": "Aldi - HQ",
-        "type": "Email"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Email: CHEP Spec Pallet",
-        "account": "CHEP (HQ)",
-        "type": "Email"
-      },
-      {
-        "date": "2026-09-28",
-        "subject": "Call",
-        "account": "TJX - Canada",
-        "type": "Call"
-      },
-      {
-        "date": "2026-09-28",
-        "subject": "Call",
-        "account": "Anheuser-Busch InBev",
-        "type": "Call"
-      },
-      {
-        "date": "2026-09-21",
-        "subject": "Call",
-        "account": "TJX Companies",
-        "type": "Call"
-      },
-      {
-        "date": "2026-09-18",
-        "subject": "Call",
-        "account": "Anheuser-Busch InBev",
-        "type": "Call"
-      },
-      {
-        "date": "2026-09-18",
-        "subject": "Call",
-        "account": "Crown Cork & Seal",
-        "type": "Call"
-      },
-      {
-        "date": "2026-08-14",
-        "subject": "Call",
-        "account": "Walmart Dairy",
-        "type": "Call"
-      },
-      {
-        "date": "2026-08-13",
-        "subject": "Call",
-        "account": "Walmart Dairy",
-        "type": "Call"
-      },
-      {
-        "date": "2026-08-10",
-        "subject": "Call",
-        "account": "TJX Companies",
-        "type": "Call"
-      },
-      {
-        "date": "2026-08-10",
-        "subject": "Call",
+        "date": "2026-12-07",
+        "subject": "Activity logged",
         "account": "Albertsons Companies HQ",
-        "type": "Call"
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "Kroger Corporate - HQ",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "TJX Companies",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "PepsiCo",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-25",
+        "subject": "Activity logged",
+        "account": "World Class Distribution (Trader Joe's)",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-23",
+        "subject": "Activity logged",
+        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-23",
+        "subject": "Activity logged",
+        "account": "Aldi - HQ",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-23",
+        "subject": "Activity logged",
+        "account": "TJX Companies",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-06",
+        "subject": "Activity logged",
+        "account": "CHEP (HQ - Orlando, FL)",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-09",
+        "subject": "Activity logged",
+        "account": "General Mills",
+        "type": "Task"
+      },
+      {
+        "date": "2026-11-02",
+        "subject": "Activity logged",
+        "account": "Kroger - Salem, VA",
+        "type": "Task"
       }
     ]
   },
   "Jack Subel": {
-    "n_acts": 157,
-    "n_opps": 10,
+    "n_acts": 179,
+    "n_opps": 8,
     "pipe": 212201418,
-    "total_pipe": 212201418,
+    "total_pipe": 52201418,
     "n_accts": 11,
     "accts": [],
     "n_targets": 12,
     "never": 1,
     "penetration": 91.7,
     "days_since": 1,
-    "last_act": "2026-11-30",
+    "last_act": "2026-12-07",
     "monthly": {
       "1": 4,
       "2": 5,
@@ -706,9 +689,27 @@ export const REP_DATA = {
       "11": 5
     },
     "never_list": [
-      "Kubota Mfg. Of America Corp. (1)"
+      "Kubota Mfg. Of America Corp."
     ],
     "recent_acts": [
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Cameron International Corporation - SLB Group",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-07",
+        "subject": "Activity logged",
+        "account": "Satellite Industries Inc. P5",
+        "type": "Task"
+      },
+      {
+        "date": "2026-12-03",
+        "subject": "Activity logged",
+        "account": "Loose Plastics, Inc.",
+        "type": "Task"
+      },
       {
         "date": "2026-11-30",
         "subject": "Activity logged",
@@ -725,24 +726,6 @@ export const REP_DATA = {
         "date": "2026-11-23",
         "subject": "Activity logged",
         "account": "Cameron International Corporation - SLB Group",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-02",
-        "subject": "Activity logged",
-        "account": "John Deere",
-        "type": "Task"
-      },
-      {
-        "date": "2026-09-22",
-        "subject": "Activity logged",
-        "account": "Daimler Trucks North America LLC",
-        "type": "Task"
-      },
-      {
-        "date": "2026-09-11",
-        "subject": "Activity logged",
-        "account": "Kawasaki Motors MFG Corp USA P5",
         "type": "Task"
       }
     ]
@@ -2808,7 +2791,7 @@ export const TOP25_STATUS = {
     {
       "name": "Ford Customer Service Division - FCSD",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-01"
     },
     {
       "name": "Nissan Mexicana SA DE CV",
@@ -2823,7 +2806,7 @@ export const TOP25_STATUS = {
     {
       "name": "RealTruck",
       "engaged": true,
-      "last_activity": "2026-11-11"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "Scout Motors",
@@ -2835,7 +2818,7 @@ export const TOP25_STATUS = {
     {
       "name": "Cameron International Corporation - SLB Group",
       "engaged": true,
-      "last_activity": "2026-11-23"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Daimler Trucks North America LLC",
@@ -2843,12 +2826,12 @@ export const TOP25_STATUS = {
       "last_activity": "2026-09-22"
     },
     {
-      "name": "John Deere (1)",
+      "name": "John Deere",
       "engaged": true,
       "last_activity": "2025-01-09"
     },
     {
-      "name": "John Deere (2)",
+      "name": "John Deere",
       "engaged": true,
       "last_activity": "2026-11-02"
     },
@@ -2858,19 +2841,19 @@ export const TOP25_STATUS = {
       "last_activity": "2026-09-11"
     },
     {
-      "name": "Kubota Mfg. Of America Corp. (1)",
+      "name": "Kubota Mfg. Of America Corp.",
       "engaged": false,
       "last_activity": null
     },
     {
-      "name": "Kubota Mfg. Of America Corp. (2)",
+      "name": "Kubota Mfg. Of America Corp.",
       "engaged": true,
       "last_activity": "2026-10-21"
     },
     {
       "name": "Loose Plastics, Inc.",
       "engaged": true,
-      "last_activity": "2026-11-24"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Navistar, Inc.",
@@ -2885,7 +2868,7 @@ export const TOP25_STATUS = {
     {
       "name": "Satellite Industries Inc. P5",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Satellite Industries, Inc. A4",
@@ -2902,7 +2885,7 @@ export const TOP25_STATUS = {
     {
       "name": "Albertsons Companies HQ",
       "engaged": true,
-      "last_activity": "2026-08-13"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Aldi - HQ",
@@ -2967,7 +2950,7 @@ export const TOP25_STATUS = {
     {
       "name": "Kroger Corporate - HQ",
       "engaged": true,
-      "last_activity": "2026-08-24"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Kroger/Fred Meyer - Clackamas, OR",
@@ -2982,7 +2965,7 @@ export const TOP25_STATUS = {
     {
       "name": "Niagara Bottling (HQ - Diamond Bar, CA)",
       "engaged": true,
-      "last_activity": "2026-11-23"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "PepsiCo",
@@ -3012,7 +2995,7 @@ export const TOP25_STATUS = {
     {
       "name": "TJX Companies",
       "engaged": true,
-      "last_activity": "2026-11-23"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Tyson Foods (Council Bluffs, IA)",
@@ -3021,8 +3004,8 @@ export const TOP25_STATUS = {
     },
     {
       "name": "Tyson Foods (HQ - Springdale, AR)",
-      "engaged": true,
-      "last_activity": "2026-08-10"
+      "engaged": false,
+      "last_activity": null
     },
     {
       "name": "UNFI Corporate",
@@ -3049,7 +3032,7 @@ export const TOP25_STATUS = {
     {
       "name": "Berlin Packaging",
       "engaged": true,
-      "last_activity": "2026-11-09"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Crown Packaging",
@@ -3094,22 +3077,22 @@ export const TOP25_STATUS = {
     {
       "name": "Stephen Gould Corporation",
       "engaged": true,
-      "last_activity": "2026-11-10"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Uline",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Veritiv - Wi",
       "engaged": true,
-      "last_activity": "2026-11-17"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Veritiv Operating Co. (Unisource)",
       "engaged": true,
-      "last_activity": "2026-10-13"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Volvo Construction Equipment",
@@ -3131,12 +3114,12 @@ export const TOP25_STATUS = {
     {
       "name": "Danone",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-02"
     },
     {
       "name": "DeRemate.com de Mexico S. de R.L. de C.V.",
       "engaged": true,
-      "last_activity": "2026-11-27"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "Diageo",
@@ -3176,7 +3159,7 @@ export const TOP25_STATUS = {
     {
       "name": "GRUPO BIMBO",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Grupo Bocar",
@@ -3243,12 +3226,12 @@ export const TOP25_STATUS = {
     {
       "name": "ElringKlinger",
       "engaged": true,
-      "last_activity": "2026-08-29"
+      "last_activity": "2026-09-16"
     },
     {
       "name": "Hiho Wheel Mexico - SUB 31",
       "engaged": true,
-      "last_activity": "2026-11-10"
+      "last_activity": "2026-12-01"
     },
     {
       "name": "Hyundai Motor North America",
@@ -3278,7 +3261,7 @@ export const TOP25_STATUS = {
     {
       "name": "Lucid Motors - P3",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Microvast Inc",
@@ -3338,7 +3321,7 @@ export const TOP25_STATUS = {
     {
       "name": "RIVIAN P3",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Robert Bosch Mexico Sistemas S.A. De C.V.",
@@ -3358,17 +3341,17 @@ export const TOP25_STATUS = {
     {
       "name": "TESLA",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Thyssenkrupp Mexico P3",
       "engaged": true,
-      "last_activity": "2026-11-25"
+      "last_activity": "2026-12-01"
     },
     {
       "name": "Thyssenkrupp Mexico Sub 31",
       "engaged": true,
-      "last_activity": "2026-11-19"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "TREMEC",
@@ -3385,32 +3368,32 @@ export const TOP25_STATUS = {
     {
       "name": "Benteler - P3",
       "engaged": true,
-      "last_activity": "2026-10-05"
+      "last_activity": "2026-12-06"
     },
     {
       "name": "Bmw Manufacturing, Llc",
       "engaged": true,
-      "last_activity": "2025-04-04"
+      "last_activity": "2026-12-06"
     },
     {
       "name": "Clarios, LLC",
       "engaged": true,
-      "last_activity": "2026-11-20"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Cummins Inc.",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "Daimler Purchasing",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Dana Inc.",
       "engaged": true,
-      "last_activity": "2026-09-25"
+      "last_activity": "2026-12-06"
     },
     {
       "name": "Fixx Energy, LLC (AESC)",
@@ -3420,17 +3403,17 @@ export const TOP25_STATUS = {
     {
       "name": "Flex-N-Gate",
       "engaged": true,
-      "last_activity": "2026-11-16"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Form Energy",
       "engaged": true,
-      "last_activity": "2026-09-25"
+      "last_activity": "2026-12-06"
     },
     {
       "name": "Honda Development and Manufacturing of America, LLC",
       "engaged": true,
-      "last_activity": "2026-11-27"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "Jtekt",
@@ -3440,7 +3423,7 @@ export const TOP25_STATUS = {
     {
       "name": "Lear Corporation",
       "engaged": true,
-      "last_activity": "2026-11-30"
+      "last_activity": "2026-12-07"
     },
     {
       "name": "Linamar",
@@ -3450,7 +3433,7 @@ export const TOP25_STATUS = {
     {
       "name": "Magna Powertrain USA",
       "engaged": true,
-      "last_activity": "2026-11-26"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "Mazda North American Operations",
@@ -3465,12 +3448,12 @@ export const TOP25_STATUS = {
     {
       "name": "Meritor",
       "engaged": true,
-      "last_activity": "2026-11-23"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "PackIQ - P3",
       "engaged": true,
-      "last_activity": "2026-11-16"
+      "last_activity": "2026-12-04"
     },
     {
       "name": "Scout Motors - P3",
@@ -3480,7 +3463,7 @@ export const TOP25_STATUS = {
     {
       "name": "Subaru Of Indiana Automotive",
       "engaged": true,
-      "last_activity": "2026-10-21"
+      "last_activity": "2026-12-06"
     },
     {
       "name": "Takeda",
@@ -3505,7 +3488,7 @@ export const TOP25_STATUS = {
     {
       "name": "Volvo Car USA",
       "engaged": true,
-      "last_activity": "2026-11-23"
+      "last_activity": "2026-12-03"
     },
     {
       "name": "VOLVO TRUCK P3 A4",
@@ -3515,7 +3498,7 @@ export const TOP25_STATUS = {
     {
       "name": "Yanfeng International",
       "engaged": true,
-      "last_activity": "2026-11-11"
+      "last_activity": "2026-12-06"
     }
   ],
   "Vonn McQuiston": [
@@ -3578,27 +3561,27 @@ export const TOP25_STATUS = {
 };
 
 export const FINDINGS = [
-  {"sev":"HIGH","rep":"Eric Cin","finding":"Eric Cin: Last active Nov 25 (6d). 5/6 = 83.3% — FCA USA never contacted. 12 opps $29.6M. Ford P736 Drop-In $9.6M still at Design. Activity count: 1 YTD — critically low.","action":"Contact FCA USA immediately. Ford P736 Drop-In $9.6M — advance from Design to Business Case. Activity logging is critical."},
-  {"sev":"HIGH","rep":"Vonn McQuiston","finding":"Vonn McQuiston: Last active Nov 9 — 22 days inactive. 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. Pipeline $116.8M with 30 opps.","action":"22 days without activity. Contact Iowa Park and Mustang Extreme immediately. EMW Roll Off Lid System $3M past Dec 18 close."},
-  {"sev":"POSITIVE","rep":"Jack Subel","finding":"Jack Subel: Last active Nov 30 (1d). 11/12 = 91.7% — Kubota (1 of 2 records) never contacted. SLB OPTIDC $148M BC. SLB WBT $24M and Freebird/gCUB $1M each due Dec 1. Pipeline $212.2M.","action":"SLB WBT $24M closes today Dec 1 — confirm status. Contact Kubota record 1."},
-  {"sev":"POSITIVE","rep":"Jake Heinecke","finding":"Jake Heinecke: Last active Nov 23 (8d). 28/30 = 93.3% — Goodwill Colorado and Petco never contacted. TJXX DC6 $4.9M Quote and Niagara 12oz $633K both past Nov 27 close — confirm outcomes. Pipeline $21.7M with 22 opps.","action":"Confirm TJXX DC6 and Niagara 12oz outcomes. TJX Canada DC6 $900K Testing due Dec 31."},
-  {"sev":"POSITIVE","rep":"Kent Buckingham","finding":"Kent Buckingham: Last active Nov 25 (6d). 14/14 = 100% — added New Holland Agriculture and Volvo Construction Equipment. Nordstrom $719.8K and Postal Products $24K past Nov 30 — confirm orders. Pipeline $1.6M.","action":"Confirm Nordstrom and Postal Products outcomes. Schutz IBC $25K and Stephen Gould $20K due Dec 20."},
-  {"sev":"POSITIVE","rep":"Mariano Lobos","finding":"Mariano Lobos: Last active Nov 30 (1d). 20/20 = 100%. FORM TRAYS $627.9K Production Tool due Dec 30. Spheros HVAC $300K BC new. +2 new opps LOGISALL $200K and NHK $10K added Nov 26. Pipeline $6.3M with 12 opps.","action":"FORM TRAYS $627.9K — confirm delivery timeline Dec 30. Qualify Spheros HVAC $300K."},
-  {"sev":"POSITIVE","rep":"Matt Olsen","finding":"Matt Olsen: Last active Nov 23 (8d). 31/32 = 96.9% — Connor Metal Stamping never contacted. PCS Tesla $612K past Nov 27. P51 Lucid Rotor/Stators/Tall Rotor all past Nov 30. Pipeline $5.1M with 14 opps.","action":"Confirm PCS Tesla $612K and all Lucid P51 outcomes. Contact Connor Metal Stamping."},
-  {"sev":"POSITIVE","rep":"Rebecca Krueger","finding":"Rebecca Krueger: Last active Nov 30 (1d). 27/27 = 100%. Accuride $3.035M Quote due Dec 18. SR200608 Prototype $566K past Nov 30. 4 new Nov lost deals removed. Pipeline $25.0M with 50 opps.","action":"SR200608 $566K Prototype — advance to Quote. Confirm Honda 30M Pilot opps and Magna MG2 outcomes."}
+  {"sev":"HIGH","rep":"Eric Cin","finding":"Eric Cin: Last active Dec 1 (7d). 5/6 = 83.3% — FCA USA still never contacted. Pipeline $29.6M with 12 opps. Activity count: 1 YTD — critically low.","action":"Contact FCA USA immediately. Ford P736 Drop-In $9.6M — advance from Design. Activity logging critical."},
+  {"sev":"HIGH","rep":"Vonn McQuiston","finding":"Vonn McQuiston: Last active Nov 9 — 29 days inactive. 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M.","action":"29 days without activity — CRITICAL. Contact Iowa Park and Mustang Extreme this week. EMW $3M closes Dec 18."},
+  {"sev":"POSITIVE","rep":"Jack Subel","finding":"Jack Subel: Last active Dec 7 (1d). 11/12 = 91.7% — Kubota (1 of 2 records) never contacted. SLB Lifting Skids close extended to Jan 29. SLB WBT $24M BC past due Dec 1. Pipeline $52.2M with 8 opps.","action":"SLB WBT $24M past due Dec 1 — confirm status. Contact Kubota record 1."},
+  {"sev":"POSITIVE","rep":"Jake Heinecke","finding":"Jake Heinecke: Last active Dec 7 (1d). 27/30 = 90% — Goodwill, Petco, Tyson Foods HQ never contacted. +Food Lion Network $32.5M RFI (new this week). TJXX DC6 $4.9M Quote due Dec 11. Pipeline $53.9M with 23 opps.","action":"TJXX DC6 $4.9M closes Dec 11. Food Lion $32.5M — qualify this week. Contact Goodwill, Petco, Tyson Foods HQ."},
+  {"sev":"POSITIVE","rep":"Kent Buckingham","finding":"Kent Buckingham: Last active Dec 7 (1d). 14/14 = 100%. Nordstrom $719.8K due Dec 30. Stephen Gould $20K and Schutz IBC $25K due Dec 20. Pipeline $1.6M.","action":"Nordstrom $719.8K due Dec 30 — confirm order. Schutz $25K and Stephen Gould $20K due Dec 20."},
+  {"sev":"POSITIVE","rep":"Mariano Lobos","finding":"Mariano Lobos: Last active Dec 4 (4d). 20/20 = 100%. FORM TRAYS $627.9K Production Tool due Jan 31. HIPERPACK Thermo Sleeves $1.44M Prototype due Dec 31. Pipeline $4.4M with 10 opps.","action":"FORM TRAYS $627.9K — confirm delivery timeline. HIPERPACK $1.44M — advance from Prototype."},
+  {"sev":"POSITIVE","rep":"Matt Olsen","finding":"Matt Olsen: Last active Dec 7 (1d). 31/32 = 96.9% — Connor Metal Stamping never contacted. PC 18in Wheel Pack $85K CLOSED LOST this week. PCS Tesla reduced to $335.9K. +RFQ 104763 Pyro Cover new Concept. Pipeline $4.6M with 13 opps.","action":"Contact Connor Metal Stamping. PCS Tesla $335.9K due Dec 4 — confirm outcome. JATCO 45x48 $206K due Dec 31."},
+  {"sev":"POSITIVE","rep":"Rebecca Krueger","finding":"Rebecca Krueger: Last active Dec 7 (1d). 27/27 = 100%. Accuride $3.035M Quote due Dec 18. +XJ4 Crankshaft Tray $75K CLOSED LOST (not set up for RFID/kitting). +2 new opps this week. Pipeline $25.2M with 52 opps.","action":"Accuride $3.035M closes Dec 18 — highest priority. SR200608 Prototype still open — advance to Quote."}
 ];
 export const CHANGES = [
-  ["All Reps","Report Date","November 23, 2026","December 1, 2026","Weekly update — all 167 opps from live Salesforce pull","pos"],
-  ["Eric Cin","Target Accounts","24 (prior count)","6 (live SF Rating=Top25Target)","Corrected to exact SF target list — FCA USA never contacted","neg"],
-  ["Kent Buckingham","Target Accounts","12","14","Added New Holland Agriculture and Volvo Construction Equipment from live SF","pos"],
-  ["Mariano Lobos","LOGISALL MEXICO - Steering Gears Trays","Not in pipeline","$200K Business Case","New opp added Nov 25","pos"],
-  ["Mariano Lobos","NHK SPRINGS MEXICO - DUNNAGE AND BOXES","Not in pipeline","$10K Quote","New opp added Nov 26","pos"],
-  ["Mariano Lobos","Inteva Products - DUNNAGE","Not in pipeline","$10K Quote","New opp added Nov 26","pos"],
-  ["Rebecca Krueger","Auxiliary Axle Rack SR200214","$90K active","CLOSED LOST","Lost — price $25k too high","neg"],
-  ["Rebecca Krueger","Automotive Steel Rack Modification","$30K active","CLOSED LOST","Lost — cant meet Dec delivery","neg"],
-  ["Mariano Lobos","Superior PC 18in WHEELPACKS (33006681)","$108.9K active","CLOSED LOST","Lost — 6-8 week lead time","neg"],
-  ["Mariano Lobos","Superior PC 18in WHEELPACKS (30006675)","$183.4K active","CLOSED LOST","Lost — competition had shorter lead time","neg"],
-  ["Jack Subel","Satellite Industries Inc. P5","Last active Nov 20","Last active Nov 30","New activity logged","pos"]
+  ["All Reps","Report Date","December 1, 2026","December 7, 2026","Weekly update — 165 opps from live Salesforce pull","pos"],
+  ["Jake Heinecke","Food Lion Network GS GMA Pallet","Not in pipeline","$32.5M RFI","New opp added this week — Food Lion Delhaize","pos"],
+  ["Matt Olsen","PC 18in Wheel Pack","$85K Quote","CLOSED LOST","Customer non-responsive — 12/2/26","neg"],
+  ["Matt Olsen","PCS Tesla Tray (reorder 2)","$612K Quote","$335.9K Quote","Amount reduced","neg"],
+  ["Matt Olsen","RFQ 104763 NE-42 Pyro Cover","Not in pipeline","$1 Concept","New TESLA opp added","pos"],
+  ["Rebecca Krueger","XJ4 Crankshaft Tray","$75K active","CLOSED LOST","RFID/kitting not viable for KFI — 12/4/26","neg"],
+  ["Rebecca Krueger","Mahle Medium WIP Piston Tray Reorder","Not in pipeline","$15K Quote","New opp added","pos"],
+  ["Rebecca Krueger","Rocker Arm Trays","Not in pipeline","$50K Business Case","New — Everest Packaging","pos"],
+  ["Jack Subel","SLB Lifting Skids PNLSK & PNSCF","Close date Nov 30","Close date Jan 29, 2027","Close date extended","pos"],
+  ["Vonn McQuiston","Patheon 48x40 BP with Radiation Sleeves","Not in pipeline","$150K Business Case","New opp added","pos"],
+  ["Jake Heinecke","Tyson Foods (HQ - Springdale, AR)","Engaged","NEVER CONTACTED","LastActivityDate now null in SF","neg"]
 ]
 export const TOP_ACCOUNTS = {};
 

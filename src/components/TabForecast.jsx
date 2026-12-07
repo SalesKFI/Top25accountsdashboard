@@ -13,7 +13,7 @@ import {
 // Historical recurring revenue baseline ≈ $5M/month (estimated from KFI BI data).
 // Seasonal index applied based on typical manufacturing/CPG buy patterns.
 
-const TODAY = '2026-12-01'
+const TODAY = '2026-12-07'
 const TODAY_D = new Date(TODAY)
 
 // Stage-based credibility filter — only "credible" opps count toward Go Get

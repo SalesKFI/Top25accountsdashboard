@@ -281,6 +281,8 @@ const TABS = [
   {month:'Dec',rep:'Rebecca Krueger', account:'4G North America Ingenieria',            name:'Automotive Steel Rack Modification',                  amount:30000,   lr:'Below Vol/Profitability',fb:'Cannot meet December delivery date and not worth our time. RK'},
   {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 33006681',              amount:108928,  lr:'Production Lead Time',  fb:'Customer cannot wait 6-8 weeks to ship.'},
   {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 30006675',              amount:183388,  lr:'Production Lead Time',  fb:'Customer purchased from competition - our lead time 6-8 weeks was too long.'},
+  {month:'Dec',rep:'Matt Olsen',    account:'Hiho Wheel Mexico - SUB 31',                  name:'PC 18\" Wheel Pack',                           amount:85026,  lr:'Customer Non-Responsive', fb:'12/2/26 MO: Closed opportunity. Customer is non-responsive.'},
+  {month:'Dec',rep:'Rebecca Krueger',account:'Honda Development and Manufacturing of America, LLC', name:'XJ4 Crankshaft Tray',                          amount:75000,  lr:'Below Vol/Profitability', fb:'RFID and kitting expectations not something KFI is set up for and not prepared to change for a small job. RK'},
 ]
 
 export default function TabLostDeals() {
