@@ -13,7 +13,7 @@ import {
 // Historical recurring revenue baseline ≈ $5M/month (estimated from KFI BI data).
 // Seasonal index applied based on typical manufacturing/CPG buy patterns.
 
-const TODAY = '2026-12-07'
+const TODAY = '2026-12-22'
 const TODAY_D = new Date(TODAY)
 
 // Stage-based credibility filter — only "credible" opps count toward Go Get
@@ -44,8 +44,8 @@ const SEASONAL = {
 }
 const RECURRING_BASE = 5000000  // $5M/month baseline
 
-const MONTHS_FWD = ['Dec','Jan','Feb','Mar','Apr']
-const MONTH_NUMS = {Nov:11,Dec:12,Jan:1,Feb:2,Mar:3}
+const MONTHS_FWD = ['Jan','Feb','Mar','Apr','May']
+const MONTH_NUMS = {Jan:1,Feb:2,Mar:3,Apr:4,May:5}
 
 function getMonthLabel(closeDate) {
   if (!closeDate) return null
@@ -55,9 +55,9 @@ function getMonthLabel(closeDate) {
   const m = d.getMonth() + 1
   const names = ['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
   const label = names[m]
-  if (y === 2026 && m >= 11) return label + ' 2026'
-  if (y === 2027 && m <= 3) return label + ' 2027'
-  if (y > 2027 || (y === 2027 && m > 3)) return '2028+'
+  if (y === 2026 && m === 12) return 'Past Due'
+  if (y === 2027 && m <= 5) return label + ' 2027'
+  if (y > 2027 || (y === 2027 && m > 5)) return '2028+'
   return 'Past Due'
 }
 
@@ -76,7 +76,7 @@ export default function TabForecast() {
   const JSONBIN_ENABLED = JSONBIN_BIN_ID !== '' && JSONBIN_API_KEY !== ''
   const JSONBIN_URL     = `https://api.jsonbin.io/v3/b/${JSONBIN_BIN_ID}`
 
-  const DEFAULT_RECURRING = {Nov:5000000,Dec:4000000,Jan:4800000,Feb:5100000,Mar:5500000}
+  const DEFAULT_RECURRING = {Jan:4800000,Feb:5100000,Mar:5500000,Apr:5200000,May:4900000}
 
   const [recurringEdits, setRecurringEditsState] = useState(() => {
     try {
@@ -147,7 +147,7 @@ export default function TabForecast() {
   const monthBuckets = useMemo(() => {
     const buckets = {
       'Past Due': {opps:[], raw:0, credible:0, conservative:0},
-      ...MONTHS_FWD.reduce((a,m)=>({...a,[m+(['Jan','Feb','Mar'].includes(m)?' 2027':' 2026')]:{opps:[],raw:0,credible:0,conservative:0}}),{}),
+      ...MONTHS_FWD.reduce((a,m)=>({...a,[m+(['Jan','Feb','Mar','Apr'].includes(m)?' 2027':' 2026')]:{opps:[],raw:0,credible:0,conservative:0}}),{}),
       '2028+': {opps:[], raw:0, credible:0, conservative:0},
     }
     filtered.forEach(o => {
@@ -170,7 +170,7 @@ export default function TabForecast() {
     const pd = monthBuckets['Past Due']
     rows.push({month:'Past Due',label:'Past Due',raw:+(pd.raw/1e6).toFixed(2),goGet:+(pd.credible/1e6).toFixed(2),conservative:+(pd.conservative/1e6).toFixed(2),recurring:0,total:+(pd.conservative/1e6).toFixed(2),cnt:pd.opps.length,isPast:true})
     MONTHS_FWD.forEach(m => {
-      const key = m + (['Jan','Feb','Mar'].includes(m) ? ' 2027' : ' 2026')
+      const key = m + (['Jan','Feb','Mar','Apr'].includes(m) ? ' 2027' : ' 2026')
       const b   = monthBuckets[key]
       const rec = showRecurring ? (recurringEdits[m] || 0) : 0
       const consVal = b.conservative

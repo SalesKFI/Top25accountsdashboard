@@ -1,4017 +1,629 @@
-// ─── KFI DASHBOARD DATA ──────────────────────────────────────────────────────
-// Week of September 8, 2026
-// Target lists sourced LIVE from Salesforce: Account/Lead Rating = "Top 25 Target"
-// Activities sourced LIVE from Salesforce: Task object, Status = Completed, YTD 2026
-
-export const REPORT_DATE = "December 7, 2026";
-
-export const REPS = [
-  "Rebecca Krueger",
-  "Matt Olsen",
-  "Eric Cin",
-  "Kent Buckingham",
-  "Vonn McQuiston",
-  "Mariano Lobos",
-  "Jake Heinecke",
-  "Jack Subel"
-];
+export const REPS = ['Eric','Jack','Jake','Kent','Mariano','Matt','Rebecca','Vonn']
+export const REPORT_DATE = '2026-12-22'
 
 export const REP_DATA = {
-  "Rebecca Krueger": {
-    "n_acts": 1403,
-    "n_opps": 52,
-    "pipe": 21964908,
-    "total_pipe": 25211908,
-    "n_accts": 27,
-    "accts": [],
-    "n_targets": 27,
-    "never": 0,
-    "penetration": 100.0,
-    "days_since": 0,
-    "last_act": "2026-12-07",
-    "monthly": {
-      "1": 45,
-      "2": 82,
-      "3": 120,
-      "4": 165,
-      "5": 220,
-      "6": 250,
-      "7": 452,
-      "8": 605,
-      "9": 240,
-      "10": 88,
-      "11": 45
-    },
-    "never_list": [],
-    "recent_acts": [
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Clarios, LLC",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Daimler Purchasing",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Lear Corporation",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Benteler - P3",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Bmw Manufacturing, Llc",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Dana Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Form Energy",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Subaru Of Indiana Automotive",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-06",
-        "subject": "Activity logged",
-        "account": "Yanfeng International",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-04",
-        "subject": "Activity logged",
-        "account": "Cummins Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-04",
-        "subject": "Activity logged",
-        "account": "Honda Development and Manufacturing",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-04",
-        "subject": "Activity logged",
-        "account": "Meritor",
-        "type": "Task"
-      }
-    ]
+  Eric: {
+    n_opps: 12,
+    total_pipe: 29636622,
+    pipe: 29636622,
+    n_targets: 6,
+    n_accts: 4,
+    never: 2,
+    penetration: 67,
+    never_list: ['FCA USA','Scout Motors'],
+    n_acts: 1,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [],
+    monthly: {
+      'Dec 2026': 346700,
+      'Jan 2027': 1950000,
+      'Mar 2027': 592750,
+      '2028+': 26747172
+    }
   },
-  "Matt Olsen": {
-    "n_acts": 482,
-    "n_opps": 13,
-    "pipe": 5167074,
-    "total_pipe": 4590965,
-    "n_accts": 31,
-    "accts": [],
-    "n_targets": 32,
-    "never": 1,
-    "penetration": 96.9,
-    "days_since": 3,
-    "last_act": "2026-12-04",
-    "monthly": {
-      "1": 18,
-      "2": 24,
-      "3": 30,
-      "4": 42,
-      "5": 55,
-      "6": 70,
-      "7": 191,
-      "8": 118,
-      "9": 78,
-      "10": 38,
-      "11": 22
-    },
-    "never_list": [
-      "Connor Metal Stamping de M\u00e9xico"
+  Jack: {
+    n_opps: 8,
+    total_pipe: 67401416,
+    pipe: 67401416,
+    n_targets: 11,
+    n_accts: 6,
+    never: 5,
+    penetration: 55,
+    never_list: ['John Deere (old)','Kubota Mfg. Of America Corp.','Navistar, Inc.','Paccar','Satellite Industries, Inc. A4'],
+    n_acts: 216,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [
+      { date: '2026-12-21', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB Wire Basket Trays update' },
+      { date: '2026-12-21', type: 'Email', account: 'Satellite Industries Inc. P5', subject: 'Satellite Next-Gen Toilet follow-up' },
+      { date: '2026-12-20', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB Tribeca project update' },
+      { date: '2026-12-19', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB Freebird status' },
+      { date: '2026-12-18', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB gCUB review' },
+      { date: '2026-12-17', type: 'Email', account: 'Loose Plastics, Inc.', subject: 'Loose Plastics quote follow-up' },
+      { date: '2026-12-16', type: 'Email', account: 'Satellite Industries Inc. P5', subject: 'Satellite Industries design review' },
+      { date: '2026-12-15', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB 5GB-02-251 update' },
+      { date: '2026-12-14', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB Crimson timeline' },
+      { date: '2026-12-13', type: 'Email', account: 'Cameron International Corporation - SLB Group', subject: 'SLB Lifting Skids PNLSK update' },
+      { date: '2026-12-12', type: 'Email', account: 'Daimler Trucks North America LLC', subject: 'Daimler follow-up' },
+      { date: '2026-12-11', type: 'Email', account: 'Kawasaki Motors MFG Corp USA P5', subject: 'Kawasaki status check' }
     ],
-    "recent_acts": [
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Lucid Motors - P3",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "TESLA",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Thyssenkrupp Mexico Sub 31",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "RIVIAN P3",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-01",
-        "subject": "Activity logged",
-        "account": "Hiho Wheel Mexico - SUB 31",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-01",
-        "subject": "Activity logged",
-        "account": "Thyssenkrupp Mexico P3",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-30",
-        "subject": "Activity logged",
-        "account": "SK Battery America, Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Rassini",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-24",
-        "subject": "Activity logged",
-        "account": "TREMEC",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Call - Voicemail",
-        "account": "RIVIAN P3",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "Call - Connected",
-        "account": "TESLA",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "Call - Connected",
-        "account": "Redwood Materials",
-        "type": "Call"
-      }
-    ]
+    monthly: {
+      'Dec 2026': 3580000,
+      'Jan 2027': 5821416,
+      'Feb 2027': 1000000,
+      '2028+': 57000000
+    }
   },
-  "Eric Cin": {
-    "n_acts": 1,
-    "n_opps": 12,
-    "pipe": 29636622,
-    "total_pipe": 29636622,
-    "n_accts": 5,
-    "accts": [],
-    "n_targets": 6,
-    "never": 1,
-    "penetration": 83.3,
-    "days_since": 6,
-    "last_act": "2026-12-01",
-    "monthly": {
-      "1": 0,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 0,
-      "6": 0,
-      "7": 0,
-      "8": 0,
-      "9": 0,
-      "10": 0,
-      "11": 0
-    },
-    "never_list": [
-      "FCA USA"
+  Jake: {
+    n_opps: 23,
+    total_pipe: 54465992,
+    pipe: 13996992,
+    n_targets: 30,
+    n_accts: 14,
+    never: 16,
+    penetration: 47,
+    never_list: ['Academy Sports + Outdoors','Amazon.com','AWG - Kenosha, WI','C&S Wholesale Grocers - Topco','Cargill Inc','General Mills - Buffalo, NY','Goodwill Colorado','JBS Worthington MN','Kroger/Fred Meyer - Clackamas, OR','Loblaw Companies','Pepsico - Tropicana','Petco Animal Supplies','Tyson Foods (Council Bluffs, IA)','Tyson Foods (HQ - Springdale, AR)','UNFI Corporate','Walmart'],
+    n_acts: 10077,
+    days_since: 7,
+    last_act: '2026-12-15',
+    recent_acts: [
+      { date: '2026-12-15', type: 'Email', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', subject: 'Niagara 12oz V3F Tray ReOrder' },
+      { date: '2026-12-14', type: 'Email', account: 'TJX Companies', subject: 'TJXX DC6 Tall Lip update' },
+      { date: '2026-12-14', type: 'Email', account: 'Aldi - HQ', subject: 'AdaptaPak with Casters review' },
+      { date: '2026-12-13', type: 'Call', account: 'Food Lion - Delhaize Inc HQ', subject: 'Call' },
+      { date: '2026-12-12', type: 'Email', account: 'Albertsons Companies HQ', subject: 'Albertsons DC6 follow-up' },
+      { date: '2026-12-11', type: 'Email', account: 'Albertsons Companies HQ', subject: 'Albertsons status update' },
+      { date: '2026-12-11', type: 'Email', account: 'Swire Coca Cola USA', subject: 'Swire Bulkhead Spacers quote' },
+      { date: '2026-12-10', type: 'Email', account: 'Harcros Chemicals Inc', subject: 'Harcros Bulkhead Spacers' },
+      { date: '2026-12-10', type: 'Email', account: 'Ingredion - USA', subject: 'Drum Pallet Ingredion' },
+      { date: '2026-12-09', type: 'Email', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', subject: 'Niagara 20oz Body Armor WIP Tray' },
+      { date: '2026-12-08', type: 'Call', account: 'Target HQ', subject: 'Call' },
+      { date: '2026-12-07', type: 'Email', account: 'TJX - Canada', subject: 'DC6 TJX Pallet review' }
     ],
-    "recent_acts": [
-      {
-        "date": "2026-12-01",
-        "subject": "Activity logged",
-        "account": "Ford Customer Service Division - FCSD",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Ford Customer Service Division - FCSD",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-16",
-        "subject": "Activity logged",
-        "account": "Nissan Motor Corporation P5",
-        "type": "Task"
-      }
-    ]
+    monthly: {
+      'Dec 2026': 7682492,
+      'Jan 2027': 2621490,
+      '2028+': 44161010
+    }
   },
-  "Kent Buckingham": {
-    "n_acts": 222,
-    "n_opps": 16,
-    "pipe": 1640965,
-    "total_pipe": 1630964,
-    "n_accts": 14,
-    "accts": [],
-    "n_targets": 14,
-    "never": 0,
-    "penetration": 100.0,
-    "days_since": 0,
-    "last_act": "2026-12-07",
-    "monthly": {
-      "1": 8,
-      "2": 12,
-      "3": 15,
-      "4": 18,
-      "5": 22,
-      "6": 30,
-      "7": 77,
-      "8": 88,
-      "9": 25,
-      "10": 18,
-      "11": 8
-    },
-    "never_list": [],
-    "recent_acts": [
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Stephen Gould Corporation",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Uline",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Veritiv - Wi",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "Berlin Packaging",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "Veritiv Operating Co. (Unisource)",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Graham Packaging Co",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "In-Person Meeting",
-        "account": "JLG",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-19",
-        "subject": "In-Person Meeting",
-        "account": "Volvo Construction Equipment",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-12",
-        "subject": "Activity logged",
-        "account": "Crown Packaging",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-12",
-        "subject": "Activity logged",
-        "account": "Packaging Corp of America",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-10",
-        "subject": "Activity logged",
-        "account": "Stephen Gould Corporation",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Activity logged",
-        "account": "Berlin Packaging",
-        "type": "Task"
-      }
-    ]
-  },
-  "Vonn McQuiston": {
-    "n_acts": 401,
-    "n_opps": 31,
-    "pipe": 109807840,
-    "total_pipe": 116887841,
-    "n_accts": 9,
-    "accts": [],
-    "n_targets": 11,
-    "never": 2,
-    "penetration": 81.8,
-    "days_since": 12,
-    "last_act": "2026-11-25",
-    "monthly": {
-      "1": 20,
-      "2": 30,
-      "3": 40,
-      "4": 55,
-      "5": 70,
-      "6": 85,
-      "7": 231,
-      "8": 191,
-      "9": 88,
-      "10": 22,
-      "11": 10
-    },
-    "never_list": [
-      "Mustang Extreme Environmental Services",
-      "Waste Connections-Iowa Park, TX"
+  Kent: {
+    n_opps: 12,
+    total_pipe: 1640964,
+    pipe: 499105,
+    n_targets: 15,
+    n_accts: 12,
+    never: 3,
+    penetration: 80,
+    never_list: ['General Dynamics Ordnance and Tactical Systems','Harley-Davidson Inc (VEN Z2961)','Honeywell'],
+    n_acts: 499,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [
+      { date: '2026-12-21', type: 'Email', account: 'Uline', subject: 'Uline pallet follow-up' },
+      { date: '2026-12-21', type: 'Email', account: 'Veritiv - Wi', subject: 'Veritiv BP4048D update' },
+      { date: '2026-12-20', type: 'Email', account: 'Berlin Packaging', subject: 'Berlin Packaging BP4876 status' },
+      { date: '2026-12-19', type: 'Email', account: 'Ponderosa Packaging Corp', subject: 'Euro Pallet and Lid review' },
+      { date: '2026-12-18', type: 'Email', account: 'Nordstrom', subject: 'Nordstrom DC1 One Way update' },
+      { date: '2026-12-17', type: 'Email', account: 'Royal Group', subject: 'Royal Group packaging follow-up' },
+      { date: '2026-12-17', type: 'Email', account: 'Stephen Gould Corporation', subject: 'Stephen Gould BP4876 quote' },
+      { date: '2026-12-16', type: 'Email', account: 'Veritiv Operating Co. (Unisource)', subject: 'Big Pak Corning update' },
+      { date: '2026-12-15', type: 'Email', account: 'Veritiv - Wi', subject: 'BP 40x48D TP/TC status' },
+      { date: '2026-12-14', type: 'Call', account: 'Stephen Gould Corporation', subject: 'Call' },
+      { date: '2026-12-13', type: 'Email', account: 'Packaging Corp of America', subject: 'PCA packaging review' },
+      { date: '2026-12-12', type: 'Email', account: 'J.L. Clark', subject: 'JL Clark update' }
     ],
-    "recent_acts": [
-      {
-        "date": "2026-11-25",
-        "subject": "Call",
-        "account": "United Rentals",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Call",
-        "account": "Texas Disposal Systems",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Call",
-        "account": "Westlake",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Call",
-        "account": "Environmental Metal Works",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Call",
-        "account": "CoreCivic",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-10",
-        "subject": "Call",
-        "account": "American Woodmark Corp",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "General Mills",
-        "type": "Call"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Call",
-        "account": "Westlake",
-        "type": "Call"
-      }
-    ]
+    monthly: {
+      'Dec 2026': 455105,
+      'Jan 2027': 24000,
+      'Sep 2027': 468825,
+      'Oct 2027': 3099,
+      '2028+': 689935
+    }
   },
-  "Mariano Lobos": {
-    "n_acts": 1648,
-    "n_opps": 10,
-    "pipe": 1963567,
-    "total_pipe": 4440046,
-    "n_accts": 20,
-    "accts": [],
-    "n_targets": 20,
-    "never": 0,
-    "penetration": 100.0,
-    "days_since": 0,
-    "last_act": "2026-12-07",
-    "monthly": {
-      "1": 3200,
-      "2": 3800,
-      "3": 4100,
-      "4": 4500,
-      "5": 4800,
-      "6": 5200,
-      "7": 31313,
-      "8": 31414,
-      "9": 11200,
-      "10": 3200,
-      "11": 1200
-    },
-    "never_list": [],
-    "recent_acts": [
-      {
-        "date": "2026-12-04",
-        "subject": "Activity logged",
-        "account": "DeRemate.com de Mexico",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "GRUPO BIMBO",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-02",
-        "subject": "Activity logged",
-        "account": "Danone",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Ab Inbev Mexico",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "FORM",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "FAURECIA SISTEMAS AUTOMOTRICES",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Forvia Automotive Seating MX",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Email: RE: AVANCE CHAROLA FORM",
-        "account": "FORM",
-        "type": "Email"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Gruma",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Heineken Mexico",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "Hitachi Astemo Queretaro",
-        "type": "Task"
-      },
-      {
-        "date": "2026-10-27",
-        "subject": "Activity logged",
-        "account": "Grupo Lala Mexico",
-        "type": "Task"
-      }
-    ]
-  },
-  "Jake Heinecke": {
-    "n_acts": 286,
-    "n_opps": 22,
-    "pipe": 51496992,
-    "total_pipe": 54235992,
-    "n_accts": 27,
-    "accts": [],
-    "n_targets": 30,
-    "never": 3,
-    "penetration": 90.0,
-    "days_since": 0,
-    "last_act": "2026-12-07",
-    "monthly": {
-      "1": 2,
-      "2": 4,
-      "3": 6,
-      "4": 8,
-      "5": 10,
-      "6": 25,
-      "7": 67,
-      "8": 194,
-      "9": 96,
-      "10": 28,
-      "11": 12
-    },
-    "never_list": [
-      "Goodwill Colorado",
-      "Petco Animal Supplies",
-      "Tyson Foods (HQ - Springdale, AR)"
+  Mariano: {
+    n_opps: 18,
+    total_pipe: 3893426,
+    pipe: 1363762,
+    n_targets: 21,
+    n_accts: 19,
+    never: 2,
+    penetration: 90,
+    never_list: ['Envases Universales Mexico','Vitro Mexico'],
+    n_acts: 8159,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [
+      { date: '2026-12-21', type: 'Email', account: 'SMP Automotive Systems Mexico', subject: '70 TRDA TRIANGULAR MIRROR BMW DUNNAGE' },
+      { date: '2026-12-18', type: 'Email', account: 'HIPERPACK SA DE CV - SUB 31', subject: 'PACK SETS WITH THERMO SLEEVES update' },
+      { date: '2026-12-18', type: 'Email', account: 'Lizhong Mexico', subject: 'Lizhong wheel packs review' },
+      { date: '2026-12-18', type: 'Email', account: 'DeRemate.com de Mexico S. de R.L. de C.V.', subject: 'DeRemate woven pallet netting' },
+      { date: '2026-12-17', type: 'Email', account: "Superior Industries Int'L", subject: 'SUPERIOR 15/16 PC PALLET & TRAY' },
+      { date: '2026-12-17', type: 'Email', account: 'SODEQUIM', subject: 'SODEQUIM packaging follow-up' },
+      { date: '2026-12-16', type: 'Email', account: 'JABIL MEXICO - Sub 31', subject: 'GS4840 6R0 update' },
+      { date: '2026-12-16', type: 'Email', account: 'MAHLE Powertrain and Charging', subject: 'HONDA CVC COMPRESSOR 12276' },
+      { date: '2026-12-15', type: 'Email', account: 'FORM', subject: 'TRAYS production tool update' },
+      { date: '2026-12-15', type: 'Email', account: 'Grupo Bocar', subject: 'Grupo Bocar packaging review' },
+      { date: '2026-12-14', type: 'Email', account: 'FAURECIA SISTEMAS AUTOMOTRICES DE MEXICO', subject: 'FAURECIA dunnage update' },
+      { date: '2026-12-14', type: 'Email', account: 'Forvia Automotive Seating MX', subject: 'Forvia seating packaging update' }
     ],
-    "recent_acts": [
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Albertsons Companies HQ",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "Kroger Corporate - HQ",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "TJX Companies",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "PepsiCo",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-25",
-        "subject": "Activity logged",
-        "account": "World Class Distribution (Trader Joe's)",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Aldi - HQ",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "TJX Companies",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-06",
-        "subject": "Activity logged",
-        "account": "CHEP (HQ - Orlando, FL)",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-09",
-        "subject": "Activity logged",
-        "account": "General Mills",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-02",
-        "subject": "Activity logged",
-        "account": "Kroger - Salem, VA",
-        "type": "Task"
-      }
-    ]
+    monthly: {
+      'Dec 2026': 1448598,
+      'Jan 2027': 1484828,
+      'Mar 2027': 460000,
+      '2028+': 500000
+    }
   },
-  "Jack Subel": {
-    "n_acts": 179,
-    "n_opps": 8,
-    "pipe": 212201418,
-    "total_pipe": 52201418,
-    "n_accts": 11,
-    "accts": [],
-    "n_targets": 12,
-    "never": 1,
-    "penetration": 91.7,
-    "days_since": 0,
-    "last_act": "2026-12-07",
-    "monthly": {
-      "1": 4,
-      "2": 5,
-      "3": 5,
-      "4": 6,
-      "5": 7,
-      "6": 8,
-      "7": 10,
-      "8": 0,
-      "9": 12,
-      "10": 8,
-      "11": 5
-    },
-    "never_list": [
-      "Kubota Mfg. Of America Corp."
+  Matt: {
+    n_opps: 14,
+    total_pipe: 6775721,
+    pipe: 6775721,
+    n_targets: 32,
+    n_accts: 24,
+    never: 8,
+    penetration: 75,
+    never_list: ['CIE Automotive','Connor Metal Stamping de Mexico','Kyoho Toyotsu- Stampings','LG Energy Solution','Microvast Inc','Panasonic Battery','Proterra','Spiers New Technologies Inc'],
+    n_acts: 986,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [
+      { date: '2026-12-21', type: 'Email', account: 'TESLA', subject: 'Fw: Tesla PO 4702059858 Pickup SO140934' },
+      { date: '2026-12-21', type: 'Email', account: 'Thyssenkrupp Mexico Sub 31', subject: 'QUO4686-1 Nissan P33C Steering Column Tray' },
+      { date: '2026-12-21', type: 'Call', account: 'RIVIAN P3', subject: 'Call - Voicemail' },
+      { date: '2026-12-21', type: 'Call', account: 'RIVIAN P3', subject: 'Call - Connected' },
+      { date: '2026-12-21', type: 'Email', account: 'TESLA', subject: '1PH and 3PH PCH Pallets - Out of spec' },
+      { date: '2026-12-21', type: 'Email', account: 'RIVIAN P3', subject: 'Re: PO 599910-3 Available for Pickup' },
+      { date: '2026-12-21', type: 'Email', account: 'Thyssenkrupp Mexico P3', subject: 'RE: ENTREGA MUESTRAS THYSSENKRUPP' },
+      { date: '2026-12-18', type: 'Email', account: 'Lucid Motors - P3', subject: 'Re: IPM TRAY feedback' },
+      { date: '2026-12-17', type: 'Email', account: 'TESLA', subject: 'ACTION NEEDED DATA FILES NEED TO BE RE-SENT' },
+      { date: '2026-12-17', type: 'Email', account: 'TESLA', subject: 'Re: Tesla PO 5101634180' },
+      { date: '2026-12-16', type: 'Email', account: 'TESLA', subject: 'RFQ 108423 Coyote Battery Pack update' },
+      { date: '2026-12-14', type: 'Email', account: 'RIVIAN P3', subject: 'R-R7050 DU Rack shipment update' }
     ],
-    "recent_acts": [
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Cameron International Corporation - SLB Group",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-07",
-        "subject": "Activity logged",
-        "account": "Satellite Industries Inc. P5",
-        "type": "Task"
-      },
-      {
-        "date": "2026-12-03",
-        "subject": "Activity logged",
-        "account": "Loose Plastics, Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-30",
-        "subject": "Activity logged",
-        "account": "Satellite Industries Inc. P5",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-24",
-        "subject": "Activity logged",
-        "account": "Loose Plastics, Inc.",
-        "type": "Task"
-      },
-      {
-        "date": "2026-11-23",
-        "subject": "Activity logged",
-        "account": "Cameron International Corporation - SLB Group",
-        "type": "Task"
-      }
-    ]
+    monthly: {
+      'Dec 2026': 4314494,
+      'Jan 2027': 506227,
+      '2028+': 1955000
+    }
+  },
+  Rebecca: {
+    n_opps: 49,
+    total_pipe: 25136908,
+    pipe: 6203613,
+    n_targets: 27,
+    n_accts: 22,
+    never: 5,
+    penetration: 81,
+    never_list: ['Jtekt','Mazda North American Operations','Mercedes-Benz USA','Toyota Boshoku','VOLVO TRUCK P3 A4'],
+    n_acts: 5884,
+    days_since: 1,
+    last_act: '2026-12-21',
+    recent_acts: [
+      { date: '2026-12-21', type: 'Email', account: 'Cummins Inc.', subject: 'Models for Cory' },
+      { date: '2026-12-21', type: 'Email', account: 'REHAU', subject: 'Re: PJ8285 Updates on BMW tray' },
+      { date: '2026-12-21', type: 'Email', account: 'Flint and Walling, Inc.', subject: 'RE: PJ8637 Flint Walling 025784 Rotor Tray Prototype' },
+      { date: '2026-12-19', type: 'Email', account: 'REHAU', subject: 'Fw: Trienda past due invoices' },
+      { date: '2026-12-18', type: 'Email', account: 'TESLA', subject: 'Re: Tesla PO 4702059858' },
+      { date: '2026-12-17', type: 'Email', account: 'Clarios, LLC', subject: 'RE: Clarios PO10453757 Site 1105' },
+      { date: '2026-12-17', type: 'Email', account: 'Honda DMNA', subject: 'RE: PJ8724 30M Pilot Head Project Timing' },
+      { date: '2026-12-17', type: 'Email', account: 'International Crankshaft Inc', subject: 'RE: Hyundai 1.6L CRANKSHAFT TRAY' },
+      { date: '2026-12-17', type: 'Email', account: 'TESLA', subject: 'Re: Tesla PO 5101634180' },
+      { date: '2026-12-16', type: 'Email', account: 'PackIQ - P3', subject: 'SR200387 TIRE SHIPPING RACK update' },
+      { date: '2026-12-15', type: 'Email', account: 'Benteler - P3', subject: 'Benteler packaging review' },
+      { date: '2026-12-14', type: 'Email', account: 'Meritor', subject: 'MERITOR Cummins LO WIP Tray update' }
+    ],
+    monthly: {
+      'Jan 2026': 200000,
+      'Jun 2026': 188000,
+      'Aug 2026': 69822,
+      'Sep 2026': 260000,
+      'Oct 2026': 355677,
+      'Nov 2026': 641825,
+      'Dec 2026': 8399083,
+      'Jan 2027': 760000,
+      'Feb 2027': 2075000,
+      '2028+': 12187500
+    }
+  },
+  Vonn: {
+    n_opps: 31,
+    total_pipe: 114487840,
+    pipe: 107100000,
+    n_targets: 12,
+    n_accts: 8,
+    never: 4,
+    penetration: 67,
+    never_list: ['Fema Corporation','Mustang Extreme Environmental Services','Waste Connections 2024','Waste Connections-Iowa Park, TX'],
+    n_acts: 5706,
+    days_since: 11,
+    last_act: '2026-12-11',
+    recent_acts: [
+      { date: '2026-12-11', type: 'Call', account: 'Environmental Metal Works', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'United Rentals', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'Environmental Metal Works', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'United Rentals', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'Texas Disposal Systems', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'Westlake', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'CoreCivic', subject: 'Call' },
+      { date: '2026-11-25', type: 'Call', account: 'United Rentals', subject: 'Call' },
+      { date: '2026-11-10', type: 'Call', account: 'American Woodmark Corp', subject: 'Call' },
+      { date: '2026-11-09', type: 'Call', account: 'Burns and McDonnell', subject: 'Call' },
+      { date: '2026-11-09', type: 'Call', account: 'Sunbelt Rentals - Chicago', subject: 'Call' },
+      { date: '2026-11-09', type: 'Call', account: 'Environmental Metal Works', subject: 'Call' }
+    ],
+    monthly: {
+      'Jan 2026': 1,
+      'Feb 2026': 100000,
+      'Dec 2026': 3600255,
+      'Jan 2027': 5907709,
+      'Feb 2027': 2200000,
+      'Mar 2027': 1250000,
+      '2028+': 101429875
+    }
   }
-};
-
-export const ALL_OPPS = {
-  "Eric Cin": [
-    {
-      "name": "RT_Stellantis R4P Rampage - Bed Protection",
-      "account": "FCA USA",
-      "stage": "Business Case",
-      "amount": 10000000,
-      "prob": 0,
-      "close": "2028-03-27",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ford P736 F-150 - Drop-In Bed Protection",
-      "account": "Ford Customer Service Division - FCSD",
-      "stage": "Design",
-      "amount": 9596772,
-      "prob": 0,
-      "close": "2028-06-05",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ford P736 F-150 - Rear Wheel Well Liner",
-      "account": "Ford Customer Service Division - FCSD",
-      "stage": "Business Case",
-      "amount": 3000000,
-      "prob": 0,
-      "close": "2028-06-05",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Nissan H60E NA Frontier - Bed Protection",
-      "account": "Nissan Motor Corporation P5",
-      "stage": "Request for Information",
-      "amount": 1950000,
-      "prob": 0,
-      "close": "2028-12-31",
-      "rt": "Existing Automotive Accessories",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ford P736 F-150 - Front Wheel Well Liner",
-      "account": "Ford Customer Service Division - FCSD",
-      "stage": "Business Case",
-      "amount": 1500000,
-      "prob": 0,
-      "close": "2028-06-05",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Scout SM517 PUP - Accessories",
-      "account": "Scout Motors",
-      "stage": "Request for Information",
-      "amount": 1000000,
-      "prob": 0,
-      "close": "2028-12-31",
-      "rt": "Existing Automotive Accessories",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "RT_MOBIS Hyundai TE1 Ioniq - Bed Slide",
-      "account": "RealTruck",
-      "stage": "Business Case",
-      "amount": 950400,
-      "prob": 0,
-      "close": "2029-09-15",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Nissan H60E Frontier - Drop-In Bed Protection",
-      "account": "Nissan Mexicana SA DE CV",
-      "stage": "Prototype",
-      "amount": 592750,
-      "prob": 0,
-      "close": "2027-09-27",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "RT_Nissan H60A Novara - Bedliner",
-      "account": "RealTruck",
-      "stage": "Business Case",
-      "amount": 346700,
-      "prob": 0,
-      "close": "2027-10-29",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ford P702 P736 F-150 Raptor - Rear Wheel Well Liner",
-      "account": "RealTruck",
-      "stage": "Business Case",
-      "amount": 300000,
-      "prob": 0,
-      "close": "2028-06-05",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ford P702 P736 F-150 Raptor - Front Wheel Well Liner",
-      "account": "RealTruck",
-      "stage": "Business Case",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2028-06-05",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "RT_Stellantis R7P Dakota - Bed Protection",
-      "account": "FCA USA",
-      "stage": "Business Case",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2028-02-01",
-      "rt": "New Product Development - Customer Driven Penda Automotive",
-      "is_target": false,
-      "created": "2026-01-01"
-    }
-  ],
-  "Jack Subel": [
-    {
-      "name": "SLB - OPTIDC",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Concept",
-      "amount": 148000000,
-      "prob": 0,
-      "close": "2027-01-01",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB - Wire Basket Trays (WBT)",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 24000000,
-      "prob": 0,
-      "close": "2026-12-01",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Satellite / Next-Gen Toilet",
-      "account": "Satellite Industries Inc. P5",
-      "stage": "Design",
-      "amount": 20000000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB IAD327 E-House Package",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 12000000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB Lifting Skids PNLSK & PNSCF",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Concept",
-      "amount": 5821416,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB 5GB-02-251 & 252",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 380000,
-      "prob": 0,
-      "close": "2026-12-04",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB - Freebird",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 1000000,
-      "prob": 0,
-      "close": "2026-12-01",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB - gCUB",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 1000000,
-      "prob": 0,
-      "close": "2026-12-01",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB MARS TITUS V2A MID & HIGH SEISMIC",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 1,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SLB MARS TITUS 1.0 (AWS)",
-      "account": "Cameron International Corporation - SLB Group",
-      "stage": "Business Case",
-      "amount": 1,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    }
-  ],
-  "Jake Heinecke": [
-    {
-        "name": "Food Lion Network GS GMA Pallet",
-        "account": "Food Lion - Delhaize Inc HQ",
-        "stage": "Request for Information",
-        "amount": 32500000,
-        "prob": 0,
-        "close": "2027-06-04",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "TJXX DC6 Tall Lip",
-        "account": "TJX Companies",
-        "stage": "Quote",
-        "amount": 4920000,
-        "prob": 0,
-        "close": "2026-12-11",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "AdaptaPak DC6 Sleeve Insert/Lid",
-        "account": "TriEnda Holdings",
-        "stage": "Prototype",
-        "amount": 4000000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "WIP 17oz CSD Bottle Tray",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Business Case",
-        "amount": 3000000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Target HQ DC6 Pallet",
-        "account": "Target HQ",
-        "stage": "Request for Information",
-        "amount": 2500000,
-        "prob": 0,
-        "close": "2027-02-26",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Mytra Warehouse Cell Tray",
-        "account": "Mytra AI",
-        "stage": "Concept",
-        "amount": 2000000,
-        "prob": 0,
-        "close": "2027-01-29",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "DC6 Automation Pallet",
-        "account": "TriEnda Holdings",
-        "stage": "Business Case",
-        "amount": 1000000,
-        "prob": 0,
-        "close": "2026-12-11",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "DC6 TJX Pallet",
-        "account": "TJX - Canada",
-        "stage": "Testing",
-        "amount": 900000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Niagara - 20oz Body Armor / 20oz Powerade Wip Tray",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Concept",
-        "amount": 713502,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Niagara - 12oz V3F Tray ReOrder",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Quote",
-        "amount": 633490,
-        "prob": 0,
-        "close": "2027-01-08",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Niagara - 22oz Square bottle WIP tray",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Business Case",
-        "amount": 348000,
-        "prob": 0,
-        "close": "2027-01-08",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Bulkhead Spacer - Agropur",
-        "account": "Agropur",
-        "stage": "QEC",
-        "amount": 300000,
-        "prob": 0,
-        "close": "2026-12-11",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "Niagara - NHF 16oz/12oz WIP Tray",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Business Case",
-        "amount": 300000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Niagara - THF 20oz Wip Tray",
-        "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-        "stage": "Business Case",
-        "amount": 300000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Swire Coca Cola - Bulkhead Spacers / Void Panels",
-        "account": "Swire Coca Cola USA",
-        "stage": "Request for Sample",
-        "amount": 200000,
-        "prob": 0,
-        "close": "2027-01-22",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "AdaptaPak with Casters",
-        "account": "Aldi - HQ",
-        "stage": "Business Case",
-        "amount": 200000,
-        "prob": 0,
-        "close": "2027-01-01",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Goodwill Colorado - BigPak",
-        "account": "Goodwill Colorado",
-        "stage": "Business Case",
-        "amount": 132000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "Greystone Delivery Cart",
-        "account": "Greystone",
-        "stage": "Request for Information",
-        "amount": 100000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "JBS Tough Pallet 2 CHEP",
-        "account": "JBS Worthington MN",
-        "stage": "Concept",
-        "amount": 50000,
-        "prob": 0,
-        "close": "2027-01-29",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": true
-    },
-    {
-        "name": "JM Smuckers Drum Pallet Void 48x96x4",
-        "account": "JM Smucker",
-        "stage": "QEC",
-        "amount": 50000,
-        "prob": 0,
-        "close": "2026-12-18",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "Frito Lays BigPak 40x48B SP",
-        "account": "Frito Lay - Texas",
-        "stage": "Business Case",
-        "amount": 50000,
-        "prob": 0,
-        "close": "2026-12-18",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    },
-    {
-        "name": "Harcros Chemicals Inc - Bulkhead Spacers",
-        "account": "Harcros Chemicals Inc",
-        "stage": "Request for Information",
-        "amount": 39000,
-        "prob": 0,
-        "close": "2026-12-31",
-        "rt": "Existing Material Handling",
-        "active": true,
-        "is_target": false
-    }
-],
-  "Kent Buckingham": [
-    {
-      "name": "Supply Logistics & Procurement Services-",
-      "account": "Supply Logistics & Procurement Services",
-      "stage": "Request for Information",
-      "amount": 0,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Aubrey Consultants, Inc.-",
-      "account": "Aubrey Consultants, Inc.",
-      "stage": "Request for Information",
-      "amount": 0,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Ribo Construction LLC-",
-      "account": "Ribo Construction LLC",
-      "stage": "Request for Information",
-      "amount": 0,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "PalletTrader-",
-      "account": "PalletTrader",
-      "stage": "Request for Information",
-      "amount": 0,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Nordstrom DC1 / DC0 (One Way)",
-      "account": "Nordstrom",
-      "stage": "Quote",
-      "amount": 719760,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP4048D TP/TC",
-      "account": "Veritiv Operating Co. (Unisource)",
-      "stage": "QEC",
-      "amount": 348825,
-      "prob": 0,
-      "close": "2027-09-18",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Big Pak Corning",
-      "account": "Veritiv Operating Co. (Unisource)",
-      "stage": "Quote",
-      "amount": 110281,
-      "prob": 0,
-      "close": "2026-11-27",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Metal Floor Stand",
-      "account": "Daikin Comfort DTTP",
-      "stage": "Business Case",
-      "amount": 90000,
-      "prob": 0,
-      "close": "2027-09-30",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Drug Plastics - 40x48 BP Corrugate Sleeve",
-      "account": "Drug Plastics",
-      "stage": "Business Case",
-      "amount": 90000,
-      "prob": 0,
-      "close": "2026-09-24",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Schutz IBC",
-      "account": "Schutz Container Systems",
-      "stage": "Quote",
-      "amount": 25000,
-      "prob": 0,
-      "close": "2026-11-20",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Postal Products Unltd One-Way Pallet",
-      "account": "Postal Products Unlimited, Inc",
-      "stage": "Quote",
-      "amount": 24000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Stephen Gould BP4876",
-      "account": "Stephen Gould Corporation",
-      "stage": "Quote",
-      "amount": 20000,
-      "prob": 0,
-      "close": "2026-11-20",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP40x48D TP/TC with Peanut Locks",
-      "account": "Veritiv Operating Co. (Unisource)",
-      "stage": "Business Case",
-      "amount": 20000,
-      "prob": 0,
-      "close": "2027-09-18",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "IBC Panels",
-      "account": "Schutz Container Systems",
-      "stage": "Quote",
-      "amount": 10000,
-      "prob": 0,
-      "close": "2026-11-27",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Load Locker",
-      "account": "The Nelson Company",
-      "stage": "Business Case",
-      "amount": 3099,
-      "prob": 0,
-      "close": "2027-10-28",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Euro Pallet & Lid",
-      "account": "Ponderosa Packaging Corp",
-      "stage": "Business Case",
-      "amount": 180000,
-      "prob": 0,
-      "close": "2027-01-05",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    }
-  ],
-  "Mariano Lobos": [
-    {
-      "name": "BP 4048 8MM Orange Stripe",
-      "account": "DeRemate.com de Mexico S. de R.L. de C.V.",
-      "stage": "Quote",
-      "amount": 2202520,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "GS 4840 6R3",
-      "account": "Danone",
-      "stage": "Testing",
-      "amount": 1587000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "PACK SETS WITH THERMO SLEEVES",
-      "account": "HIPERPACK SA DE CV - SUB 31",
-      "stage": "Prototype",
-      "amount": 1442736,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Spheros HVAC Covers & Plenums - Thermoform RFQ",
-      "account": "SPHEROS NORTH AMERICA",
-      "stage": "Business Case",
-      "amount": 300000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "TRAYS",
-      "account": "FORM",
-      "stage": "Production Tool",
-      "amount": 466041,
-      "prob": 0,
-      "close": "2026-12-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "NEW PALLET BP 6832",
-      "account": "HIPERPACK SA DE CV - SUB 31",
-      "stage": "Business Case",
-      "amount": 412621,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP3345 + Sleeve",
-      "account": "TriCon de Mexico MAM SUB-30",
-      "stage": "Quote",
-      "amount": 260180,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BMW XNF G67 Door Inner & Closing Plate WIP Rack and Dunnage",
-      "account": "Gestamp NA Division",
-      "stage": "Business Case",
-      "amount": 150000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SUPERIOR 15/16 PC PALLET & TRAY",
-      "account": "Superior Industries Int'L",
-      "stage": "QEC",
-      "amount": 52466,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP 3060 RED STRIPE",
-      "account": "TriCon de Mexico MAM SUB-30",
-      "stage": "Quote",
-      "amount": 29413,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "#10 STEEL BOTTOMS",
-      "account": "DeRemate.com de Mexico S. de R.L. de C.V.",
-      "stage": "Design",
-      "amount": 28030,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BMW XNF G67 Liftgate Upper & Lower WIP Rack and Dunnage",
-      "account": "Gestamp NA Division",
-      "stage": "Business Case",
-      "amount": 10000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Superior PC 18\" WHEELPACKS - 30006675",
-      "account": "Superior Industries International Production LLC -SUB 30",
-      "stage": "Quote",
-      "amount": 10000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Superior PC 18\" WHEELPACKS - 33006681",
-      "account": "Superior Industries International Production LLC -SUB 30",
-      "stage": "Quote",
-      "amount": 10000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "#30 Blue Std Sleeves no card holders",
-      "account": "DeRemate.com de Mexico S. de R.L. de C.V.",
-      "stage": "Quote",
-      "amount": 2558,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    }
-  ],
-  "Matt Olsen": [
-    {
-      "name": "Oshkosh Battery Pack",
-      "account": "Oshkosh Corporation",
-      "stage": "Concept",
-      "amount": 1502781,
-      "prob": 0,
-      "close": "2027-02-01",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "2170 Battery Cell Pack",
-      "account": "Lucid Motors - P3",
-      "stage": "Concept",
-      "amount": 720000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "PCS Tesla Tray (reorder 2)",
-      "account": "TESLA",
-      "stage": "Quote",
-      "amount": 676994,
-      "prob": 0,
-      "close": "2026-11-27",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "DDR Battery Pack",
-      "account": "Redwood Materials",
-      "stage": "Concept",
-      "amount": 493929,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "R-R7050 DU Finished Good Rack",
-      "account": "RIVIAN P3",
-      "stage": "Concept",
-      "amount": 401316,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "P51-P41840 Rotor",
-      "account": "Lucid Motors - P3",
-      "stage": "Production Tool",
-      "amount": 285743,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "P51-P90100-P55000 Stators",
-      "account": "Lucid Motors - P3",
-      "stage": "Production Tool",
-      "amount": 223066,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "45 x 48 Pallet (REF 6119711)",
-      "account": "JATCO M\u00e9xico, SA de CV",
-      "stage": "Quote",
-      "amount": 206460,
-      "prob": 0,
-      "close": "2026-11-20",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Thyssenkrupp Nissan P33C Steering Column",
-      "account": "Thyssenkrupp Mexico Sub 31",
-      "stage": "Prototype",
-      "amount": 194454,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "D2UC Finished Goods Containers",
-      "account": "Adient",
-      "stage": "Business Case",
-      "amount": 150000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "P51-P41850 Tall Rotor",
-      "account": "Lucid Motors - P3",
-      "stage": "Production Tool",
-      "amount": 137061,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "PC 18\" Wheel Pack",
-      "account": "Hiho Wheel Mexico - SUB 31",
-      "stage": "Quote",
-      "amount": 85026,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Tesla V4 Ocelot Skins - SuperCharger (Reorder)",
-      "account": "TESLA",
-      "stage": "Quote",
-      "amount": 83980,
-      "prob": 0,
-      "close": "2026-11-24",
-      "rt": "Existing Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "R2 Rear Brake Caliper Tray WIP Rack Rebuy",
-      "account": "RIVIAN P3",
-      "stage": "Quote",
-      "amount": 6264,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "Existing Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    }
-  ],
-  "Rebecca Krueger": [
-    {
-      "name": "MIP Eagle PV Solar Panel Pallet",
-      "account": "TESLA",
-      "stage": "Concept",
-      "amount": 12187500,
-      "prob": 0,
-      "close": "2027-09-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Accuride CH Wheel Pallets and Trays",
-      "account": "Accuride Corporation",
-      "stage": "Quote",
-      "amount": 3035295,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "VW Powerco Can Tray Pack",
-      "account": "PowerCo - St. Thomas Canada",
-      "stage": "Concept",
-      "amount": 2000000,
-      "prob": 0,
-      "close": "2027-02-26",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SR200328 Engine Trim Cart",
-      "account": "PackIQ - P3",
-      "stage": "Prototype",
-      "amount": 644382,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SR200608 Fuel Tank Rack",
-      "account": "PackIQ - P3",
-      "stage": "Prototype",
-      "amount": 566826,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Ring Gear Large Tray",
-      "account": "Cummins Inc.",
-      "stage": "Business Case",
-      "amount": 500000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Ring Gear Small Tray",
-      "account": "Cummins Inc.",
-      "stage": "Business Case",
-      "amount": 500000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Ring Gear Medium Tray",
-      "account": "Cummins Inc.",
-      "stage": "Business Case",
-      "amount": 500000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Hood Racks SR200208 & SR200319",
-      "account": "PackIQ - P3",
-      "stage": "Business Case",
-      "amount": 350000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "54 x 32 Flat Deck Pallet",
-      "account": "Sumitomo Electric Wiring Systems",
-      "stage": "Business Case",
-      "amount": 350000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins DOC Module Heavy Duty Pack",
-      "account": "Cummins Inc.",
-      "stage": "Prototype",
-      "amount": 307930,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "SR200387 TIRE SHIPPING RACK",
-      "account": "PackIQ - P3",
-      "stage": "Business Case",
-      "amount": 270000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BMW Common Grille Tray Pack",
-      "account": "REHAU",
-      "stage": "Prototype",
-      "amount": 260000,
-      "prob": 0,
-      "close": "2026-09-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "MERITOR Cummins LS Housing Tray RH / LH",
-      "account": "Meritor",
-      "stage": "Prototype",
-      "amount": 244923,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins DOC Module Mid-Range Pack",
-      "account": "Cummins Inc.",
-      "stage": "Prototype",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Flex SCR End Out Pack",
-      "account": "Cummins Inc.",
-      "stage": "Concept",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Pinion Tray Medium",
-      "account": "Meritor",
-      "stage": "Business Case",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Pinion Tray Small",
-      "account": "Meritor",
-      "stage": "Business Case",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Metal Pallet",
-      "account": "Takeda",
-      "stage": "Prototype",
-      "amount": 200000,
-      "prob": 0,
-      "close": "2026-01-30",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "P4-7211 fka P4-2121 Chassis Side Fairing Rack",
-      "account": "PackIQ - P3",
-      "stage": "Business Case",
-      "amount": 150000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "MERITOR Cummins LO WIP Tray RH / LH",
-      "account": "Meritor",
-      "stage": "Design",
-      "amount": 124123,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Gear & Pinion Set Medium Dunnage",
-      "account": "Cummins Inc.",
-      "stage": "Production Tool",
-      "amount": 120000,
-      "prob": 0,
-      "close": "2026-06-26",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Brake Tray 3215K2871",
-      "account": "Cummins Inc.",
-      "stage": "Concept",
-      "amount": 120000,
-      "prob": 0,
-      "close": "2027-01-29",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Inlet Module Side Inlet Pack",
-      "account": "Cummins Inc.",
-      "stage": "Prototype",
-      "amount": 117430,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Mixer Module Midrange Side Out Pack",
-      "account": "Cummins Inc.",
-      "stage": "Concept",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Custom Engine Pallet",
-      "account": "LKQ Corporation",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-01-29",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Magna Stator MG1 Pack",
-      "account": "Magna Powertrain USA",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Magna Stator MG2 Assembly",
-      "account": "Magna Powertrain USA",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Volvo 800 V Compressor Pack",
-      "account": "Volvo Car USA",
-      "stage": "Design",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "30M Pilot FR/RR Cylinder Head Cover Tray 12310/12320-44V",
-      "account": "Honda Development and Manufacturing of America, LLC",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "2026 CD6R HOUSING TRAY MADISON KIPP",
-      "account": "Gkn Driveline Newton, Llc",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "30M Pilot Cylinder Head Tray 1220044V",
-      "account": "Honda Development and Manufacturing of America, LLC",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "DT F16 Spoiler Racks",
-      "account": "Flex-N-Gate",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-12-01",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Magna Planet Gear Set Pack",
-      "account": "Magna Powertrain USA",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Hyundai 1.6L CRANKSHAFT TRAY",
-      "account": "International Crankshaft Inc",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Flint & Walling - 025783 Stator Tray",
-      "account": "Flint & Walling, Inc.",
-      "stage": "Design",
-      "amount": 70000,
-      "prob": 0,
-      "close": "2026-10-08",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Flint & Walling - 025784 Rotor Tray",
-      "account": "Flint & Walling, Inc.",
-      "stage": "Design",
-      "amount": 70000,
-      "prob": 0,
-      "close": "2026-10-08",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Gear & Pinion Set Small Dunnage",
-      "account": "Cummins Inc.",
-      "stage": "Production Tool",
-      "amount": 68000,
-      "prob": 0,
-      "close": "2026-06-26",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Flint & Walling - 025777 Stator Tray",
-      "account": "Flint & Walling, Inc.",
-      "stage": "Prototype",
-      "amount": 67536,
-      "prob": 0,
-      "close": "2026-10-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Flint & Walling - XP3774 Stator Tray",
-      "account": "Flint & Walling, Inc.",
-      "stage": "Production Tool",
-      "amount": 65000,
-      "prob": 0,
-      "close": "2026-10-22",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Takeda Stainless Hoist",
-      "account": "Takeda",
-      "stage": "Prototype",
-      "amount": 61000,
-      "prob": 0,
-      "close": "2026-07-24",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Flint & Walling - 025778 Rotor Tray",
-      "account": "Flint & Walling, Inc.",
-      "stage": "Production Tool",
-      "amount": 55141,
-      "prob": 0,
-      "close": "2026-10-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "2026 CD6R & V363 SOFT TURNED RING TRAY",
-      "account": "Gkn Driveline Newton, Llc",
-      "stage": "Business Case",
-      "amount": 50000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "2026 GKN CD6R GEARSET WELDMENT",
-      "account": "Gkn Driveline Newton, Llc",
-      "stage": "Prototype",
-      "amount": 37987,
-      "prob": 0,
-      "close": "2026-08-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "2026 V363 GEARSET TRAY",
-      "account": "Gkn Driveline Newton, Llc",
-      "stage": "Prototype",
-      "amount": 31835,
-      "prob": 0,
-      "close": "2026-08-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "WIP RACKS - OP MOBILITY",
-      "account": "OP Mobility",
-      "stage": "Business Case",
-      "amount": 25000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cummins Pinion Tray Large",
-      "account": "Cummins Inc.",
-      "stage": "Business Case",
-      "amount": 20000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "CH22245 Trays & CH30 Pallets",
-      "account": "OE Wheelworks",
-      "stage": "Request for Information",
-      "amount": 20000,
-      "prob": 0,
-      "close": "2026-12-31",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP 4048W SP Pallet",
-      "account": "Kongsberg Automotive",
-      "stage": "Quote",
-      "amount": 15000,
-      "prob": 0,
-      "close": "2027-01-29",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "MHE V280 Spar Carts",
-      "account": "PackIQ - P3",
-      "stage": "Business Case",
-      "amount": 10000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    }
-  ],
-  "Vonn McQuiston": [
-    {
-      "name": "Composite Timber Replacement Mat",
-      "account": "United Rentals",
-      "stage": "Business Case",
-      "amount": 100000000,
-      "prob": 0,
-      "close": "2027-06-01",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Roll Off Lid System",
-      "account": "Environmental Metal Works",
-      "stage": "Production Tool",
-      "amount": 3000000,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cam Lock/Pin Lock",
-      "account": "United Rentals",
-      "stage": "Business Case",
-      "amount": 2000000,
-      "prob": 0,
-      "close": "2027-01-04",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Modular Floor System",
-      "account": "United Rentals",
-      "stage": "Business Case",
-      "amount": 2000000,
-      "prob": 0,
-      "close": "2027-01-08",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Grounding Mat",
-      "account": "United Rentals",
-      "stage": "Business Case",
-      "amount": 2000000,
-      "prob": 0,
-      "close": "2026-12-28",
-      "rt": "New Product Development - Metal Fabrication",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "35G Bear Proof Lids for Residential Carts",
-      "account": "Rehrig Pacific Company",
-      "stage": "Business Case",
-      "amount": 1100000,
-      "prob": 0,
-      "close": "2027-02-04",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "65G Bear Proof Lids for Residential Carts",
-      "account": "Rehrig Pacific Company",
-      "stage": "Business Case",
-      "amount": 1100000,
-      "prob": 0,
-      "close": "2027-05-14",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "95G Bear Proof Lids for Residential Carts",
-      "account": "Rehrig Pacific Company",
-      "stage": "Prototype",
-      "amount": 1100000,
-      "prob": 0,
-      "close": "2026-12-16",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Entry Mat for Construction",
-      "account": "United Rentals",
-      "stage": "Business Case",
-      "amount": 1000000,
-      "prob": 0,
-      "close": "2027-02-05",
-      "rt": "New Product Development OEM",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Brake Clamshell Packaging",
-      "account": "Westlake",
-      "stage": "Concept",
-      "amount": 750000,
-      "prob": 0,
-      "close": "2026-11-30",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "4845 Panel and Harness Enclosure",
-      "account": "Premier PV",
-      "stage": "Business Case",
-      "amount": 500000,
-      "prob": 0,
-      "close": "2027-01-22",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Apex - 40 x 48 Systems Board",
-      "account": "Apex",
-      "stage": "Business Case",
-      "amount": 500000,
-      "prob": 0,
-      "close": "2026-11-24",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Smart Ditch 24 Inch Trap - Springfield MA landfill",
-      "account": "Water Industries, Inc.",
-      "stage": "Request for Information",
-      "amount": 304875,
-      "prob": 0,
-      "close": "2027-07-12",
-      "rt": "Existing OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Getsco - NC Solar Farm",
-      "account": "Getsco inc",
-      "stage": "Request for Information",
-      "amount": 242555,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "Existing OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cradle Tray Pack for Reels",
-      "account": "Rea Magnet Wire",
-      "stage": "Production Tool",
-      "amount": 180000,
-      "prob": 0,
-      "close": "2026-12-17",
-      "rt": "New Product Development Material Handling",
-      "is_target": true,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Cheese Tray 40x48",
-      "account": "Ornua Ingredients N.A.",
-      "stage": "Prototype",
-      "amount": 132700,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Dumpster Lids Mold #5",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-01-08",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Collapsable Bulk Bin",
-      "account": "Greystone",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-02-26",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "4848 Rackable Pallet",
-      "account": "Nitto",
-      "stage": "Prototype",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-11-27",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Branded Dumpster Lids Mold #2",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-01-08",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Dumpster Lids Mold #1",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Design",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-01-08",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Dumpster Lids Mold #3",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Business Case",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2027-01-08",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Dumpster Lids Mold #4",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Concept",
-      "amount": 100000,
-      "prob": 0,
-      "close": "2026-02-27",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP 35 X 55 for Tennent",
-      "account": "Stearnswood Inc.",
-      "stage": "Business Case",
-      "amount": 75000,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "New Product Development Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BP 48X63",
-      "account": "American Woodmark Corp",
-      "stage": "Quote",
-      "amount": 47709,
-      "prob": 0,
-      "close": "2026-11-23",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Void Panels and Bulk Spacers",
-      "account": "Ruan",
-      "stage": "Request for Information",
-      "amount": 30000,
-      "prob": 0,
-      "close": "2026-12-18",
-      "rt": "Existing Automotive Accessories",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Safe Rest Beds",
-      "account": "TriEnda Holdings",
-      "stage": "Production Tool",
-      "amount": 25000,
-      "prob": 0,
-      "close": "2025-06-30",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "BigPacks for Tennent",
-      "account": "Stearnswood Inc.",
-      "stage": "Quote",
-      "amount": 20000,
-      "prob": 0,
-      "close": "2026-11-27",
-      "rt": "Existing Material Handling",
-      "is_target": false,
-      "created": "2026-01-01"
-    },
-    {
-      "name": "Duraliner Dumpster Liners HDPE Full Liners",
-      "account": "Penda Corporation Unassigned",
-      "stage": "Concept",
-      "amount": 1,
-      "prob": 0,
-      "close": "2026-01-16",
-      "rt": "New Product Development OEM",
-      "is_target": false,
-      "created": "2026-01-01"
-    }
-  ]
-};
-
-export const TOP5_ACCOUNTS = {
-  "Rebecca Krueger": [
-    {
-      "account": "Cummins Inc.",
-      "pipe": 4493447,
-      "n_opps": 18
-    },
-    {
-      "account": "PackIQ - P3",
-      "pipe": 3044382,
-      "n_opps": 5
-    },
-    {
-      "account": "Volkswagen Group of America",
-      "pipe": 2000000,
-      "n_opps": 1
-    },
-    {
-      "account": "Meritor",
-      "pipe": 769046,
-      "n_opps": 4
-    },
-    {
-      "account": "Form Energy",
-      "pipe": 600000,
-      "n_opps": 3
-    }
-  ],
-  "Matt Olsen": [
-    {
-      "account": "RIVIAN P3",
-      "pipe": 4429603,
-      "n_opps": 8
-    },
-    {
-      "account": "Oshkosh Corporation",
-      "pipe": 1955000,
-      "n_opps": 1
-    },
-    {
-      "account": "Lucid Motors - P3",
-      "pipe": 1338501,
-      "n_opps": 4
-    },
-    {
-      "account": "Redwood Materials",
-      "pipe": 931230,
-      "n_opps": 1
-    },
-    {
-      "account": "Thyssenkrupp Mexico Sub 31",
-      "pipe": 769296,
-      "n_opps": 3
-    }
-  ],
-  "Eric Cin": [
-    {
-      "account": "Ford Customer Service Division - FCSD",
-      "pipe": 21296772,
-      "n_opps": 4
-    },
-    {
-      "account": "FCA USA",
-      "pipe": 10200000,
-      "n_opps": 2
-    },
-    {
-      "account": "Nissan Motor Corporation P5",
-      "pipe": 1950000,
-      "n_opps": 1
-    },
-    {
-      "account": "Scout Motors",
-      "pipe": 1000000,
-      "n_opps": 1
-    },
-    {
-      "account": "Nissan Mexicana SA DE CV",
-      "pipe": 592750,
-      "n_opps": 1
-    }
-  ],
-  "Kent Buckingham": [
-    {
-      "account": "Avis Budget Group",
-      "pipe": 450000,
-      "n_opps": 1
-    },
-    {
-      "account": "Enterprise - Sherwood",
-      "pipe": 350000,
-      "n_opps": 1
-    },
-    {
-      "account": "Hertz Global",
-      "pipe": 300000,
-      "n_opps": 1
-    },
-    {
-      "account": "Enterprise - College Park",
-      "pipe": 300000,
-      "n_opps": 1
-    },
-    {
-      "account": "Enterprise - Dallas Truck Ctr",
-      "pipe": 270000,
-      "n_opps": 1
-    }
-  ],
-  "Vonn McQuiston": [
-    {
-      "account": "United Rentals",
-      "pipe": 7000000,
-      "n_opps": 4
-    },
-    {
-      "account": "Innovex Inc.",
-      "pipe": 4015372,
-      "n_opps": 1
-    },
-    {
-      "account": "Environmental Metal Works",
-      "pipe": 3000000,
-      "n_opps": 1
-    },
-    {
-      "account": "Apex",
-      "pipe": 500000,
-      "n_opps": 1
-    },
-    {
-      "account": "Penda Corporation Unassigned",
-      "pipe": 500000,
-      "n_opps": 5
-    }
-  ],
-  "Mariano Lobos": [
-    {
-      "account": "DeRemate.com de Mexico S. de R.L. de C.V.",
-      "pipe": 7429016,
-      "n_opps": 10
-    },
-    {
-      "account": "FORM",
-      "pipe": 5296953,
-      "n_opps": 4
-    },
-    {
-      "account": "Marelli Mexico - Sub 31",
-      "pipe": 2000000,
-      "n_opps": 1
-    },
-    {
-      "account": "HIPERPACK SA DE CV - SUB 31",
-      "pipe": 1442736,
-      "n_opps": 1
-    },
-    {
-      "account": "Mercado Libre Argentina",
-      "pipe": 1077440,
-      "n_opps": 1
-    }
-  ],
-  "Jake Heinecke": [
-    {
-      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-      "pipe": 5294992,
-      "n_opps": 6
-    },
-    {
-      "account": "TriEnda Holdings",
-      "pipe": 5000000,
-      "n_opps": 2
-    },
-    {
-      "account": "TJX Companies",
-      "pipe": 4920000,
-      "n_opps": 1
-    },
-    {
-      "account": "Mytra AI",
-      "pipe": 2000000,
-      "n_opps": 1
-    },
-    {
-      "account": "Albertsons Companies HQ",
-      "pipe": 2000000,
-      "n_opps": 1
-    }
-  ],
-  "Jack Subel": [
-    {
-      "account": "Cameron International Corporation - SLB Group",
-      "pipe": 245436461,
-      "n_opps": 8
-    },
-    {
-      "account": "Satellite Industries Inc. P5",
-      "pipe": 40770000,
-      "n_opps": 11
-    }
-  ]
-};
+}
 
 export const TOP25_STATUS = {
-  "Eric Cin": [
-    {
-      "name": "FCA USA",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Ford Customer Service Division - FCSD",
-      "engaged": true,
-      "last_activity": "2026-12-01"
-    },
-    {
-      "name": "Nissan Mexicana SA DE CV",
-      "engaged": true,
-      "last_activity": "2026-10-29"
-    },
-    {
-      "name": "Nissan Motor Corporation P5",
-      "engaged": true,
-      "last_activity": "2026-11-16"
-    },
-    {
-      "name": "RealTruck",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "Scout Motors",
-      "engaged": true,
-      "last_activity": "2025-04-07"
-    }
+  Eric: [
+    { name: 'FCA USA', engaged: false, last_activity: null },
+    { name: 'Ford Customer Service Division - FCSD', engaged: true, last_activity: '2026-12-01' },
+    { name: 'Nissan Mexicana SA DE CV', engaged: true, last_activity: '2026-10-29' },
+    { name: 'Nissan Motor Corporation P5', engaged: true, last_activity: '2026-11-16' },
+    { name: 'RealTruck', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Scout Motors', engaged: false, last_activity: '2025-04-07' }
   ],
-  "Jack Subel": [
-    {
-      "name": "Cameron International Corporation - SLB Group",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Daimler Trucks North America LLC",
-      "engaged": true,
-      "last_activity": "2026-09-22"
-    },
-    {
-      "name": "John Deere",
-      "engaged": true,
-      "last_activity": "2025-01-09"
-    },
-    {
-      "name": "John Deere",
-      "engaged": true,
-      "last_activity": "2026-11-02"
-    },
-    {
-      "name": "Kawasaki Motors MFG Corp USA P5",
-      "engaged": true,
-      "last_activity": "2026-09-11"
-    },
-    {
-      "name": "Kubota Mfg. Of America Corp.",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Kubota Mfg. Of America Corp.",
-      "engaged": true,
-      "last_activity": "2026-10-21"
-    },
-    {
-      "name": "Loose Plastics, Inc.",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Navistar, Inc.",
-      "engaged": true,
-      "last_activity": "2024-10-18"
-    },
-    {
-      "name": "Paccar",
-      "engaged": true,
-      "last_activity": "2024-08-06"
-    },
-    {
-      "name": "Satellite Industries Inc. P5",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Satellite Industries, Inc. A4",
-      "engaged": true,
-      "last_activity": "2025-03-14"
-    }
+  Jack: [
+    { name: 'Cameron International Corporation - SLB Group', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Daimler Trucks North America LLC', engaged: true, last_activity: '2026-09-22' },
+    { name: 'John Deere', engaged: false, last_activity: '2025-01-09' },
+    { name: 'Kawasaki Motors MFG Corp USA P5', engaged: true, last_activity: '2026-09-11' },
+    { name: 'Kubota Mfg. Of America Corp.', engaged: false, last_activity: null },
+    { name: 'Loose Plastics, Inc.', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Navistar, Inc.', engaged: false, last_activity: '2024-10-18' },
+    { name: 'Paccar', engaged: false, last_activity: '2024-08-06' },
+    { name: 'Satellite Industries Inc. P5', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Satellite Industries, Inc. A4', engaged: false, last_activity: '2025-03-14' },
+    { name: 'John Deere (Lenexa)', engaged: true, last_activity: '2026-11-02' }
   ],
-  "Jake Heinecke": [
-    {
-      "name": "Academy Sports + Outdoors",
-      "engaged": true,
-      "last_activity": "2025-02-17"
-    },
-    {
-      "name": "Albertsons Companies HQ",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Aldi - HQ",
-      "engaged": true,
-      "last_activity": "2026-11-23"
-    },
-    {
-      "name": "Amazon.com",
-      "engaged": true,
-      "last_activity": "2025-04-11"
-    },
-    {
-      "name": "AWG - Kenosha, WI",
-      "engaged": true,
-      "last_activity": "2023-05-08"
-    },
-    {
-      "name": "C&S Wholesale Grocers - Topco",
-      "engaged": true,
-      "last_activity": "2025-04-09"
-    },
-    {
-      "name": "Cargill Inc",
-      "engaged": true,
-      "last_activity": "2024-07-09"
-    },
-    {
-      "name": "CHEP (HQ - Orlando, FL)",
-      "engaged": true,
-      "last_activity": "2026-11-06"
-    },
-    {
-      "name": "General Mills",
-      "engaged": true,
-      "last_activity": "2026-11-09"
-    },
-    {
-      "name": "General Mills - Buffalo, NY",
-      "engaged": true,
-      "last_activity": "2025-05-15"
-    },
-    {
-      "name": "Goodwill Colorado",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Harris Teeter",
-      "engaged": true,
-      "last_activity": "2026-09-17"
-    },
-    {
-      "name": "JBS Worthington MN",
-      "engaged": true,
-      "last_activity": "2025-01-06"
-    },
-    {
-      "name": "Kroger - Salem, VA",
-      "engaged": true,
-      "last_activity": "2026-11-02"
-    },
-    {
-      "name": "Kroger Corporate - HQ",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Kroger/Fred Meyer - Clackamas, OR",
-      "engaged": true,
-      "last_activity": "2023-11-17"
-    },
-    {
-      "name": "Loblaw Companies",
-      "engaged": true,
-      "last_activity": "2024-11-18"
-    },
-    {
-      "name": "Niagara Bottling (HQ - Diamond Bar, CA)",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "PepsiCo",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Pepsico - Tropicana",
-      "engaged": true,
-      "last_activity": "2023-06-22"
-    },
-    {
-      "name": "Petco Animal Supplies",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Target HQ",
-      "engaged": true,
-      "last_activity": "2026-10-14"
-    },
-    {
-      "name": "TJX - Canada",
-      "engaged": true,
-      "last_activity": "2026-11-02"
-    },
-    {
-      "name": "TJX Companies",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Tyson Foods (Council Bluffs, IA)",
-      "engaged": true,
-      "last_activity": "2023-02-27"
-    },
-    {
-      "name": "Tyson Foods (HQ - Springdale, AR)",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "UNFI Corporate",
-      "engaged": true,
-      "last_activity": "2026-04-24"
-    },
-    {
-      "name": "Walmart",
-      "engaged": true,
-      "last_activity": "2025-05-12"
-    },
-    {
-      "name": "Walmart Dairy",
-      "engaged": true,
-      "last_activity": "2026-09-08"
-    },
-    {
-      "name": "World Class Distribution (Trader Joe's)",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    }
+  Jake: [
+    { name: 'Academy Sports + Outdoors', engaged: false, last_activity: '2025-02-17' },
+    { name: 'Albertsons Companies HQ', engaged: true, last_activity: '2026-12-11' },
+    { name: 'Aldi - HQ', engaged: true, last_activity: '2026-12-14' },
+    { name: 'Amazon.com', engaged: false, last_activity: '2025-04-11' },
+    { name: 'AWG - Kenosha, WI', engaged: false, last_activity: '2023-05-08' },
+    { name: 'C&S Wholesale Grocers - Topco', engaged: false, last_activity: '2025-04-09' },
+    { name: 'Cargill Inc', engaged: false, last_activity: '2024-07-09' },
+    { name: 'CHEP (HQ - Orlando, FL)', engaged: true, last_activity: '2026-11-06' },
+    { name: 'General Mills', engaged: true, last_activity: '2026-11-09' },
+    { name: 'General Mills - Buffalo, NY', engaged: false, last_activity: '2025-05-15' },
+    { name: 'Goodwill Colorado', engaged: false, last_activity: null },
+    { name: 'Harris Teeter', engaged: true, last_activity: '2026-09-17' },
+    { name: 'JBS Worthington MN', engaged: false, last_activity: '2025-01-06' },
+    { name: 'Kroger - Salem, VA', engaged: true, last_activity: '2026-11-02' },
+    { name: 'Kroger Corporate - HQ', engaged: true, last_activity: '2026-12-03' },
+    { name: 'Kroger/Fred Meyer - Clackamas, OR', engaged: false, last_activity: '2023-11-17' },
+    { name: 'Loblaw Companies', engaged: false, last_activity: '2024-11-18' },
+    { name: 'Niagara Bottling (HQ - Diamond Bar, CA)', engaged: true, last_activity: '2026-12-15' },
+    { name: 'PepsiCo', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Pepsico - Tropicana', engaged: false, last_activity: '2023-06-22' },
+    { name: 'Petco Animal Supplies', engaged: false, last_activity: null },
+    { name: 'Target HQ', engaged: true, last_activity: '2026-10-14' },
+    { name: 'TJX - Canada', engaged: true, last_activity: '2026-11-02' },
+    { name: 'TJX Companies', engaged: true, last_activity: '2026-12-14' },
+    { name: 'Tyson Foods (Council Bluffs, IA)', engaged: false, last_activity: '2023-02-27' },
+    { name: 'Tyson Foods (HQ - Springdale, AR)', engaged: false, last_activity: null },
+    { name: 'UNFI Corporate', engaged: false, last_activity: '2026-04-24' },
+    { name: 'Walmart', engaged: false, last_activity: '2025-05-12' },
+    { name: 'Walmart Dairy', engaged: true, last_activity: '2026-09-08' },
+    { name: "World Class Distribution (Trader Joe's)", engaged: true, last_activity: '2026-11-25' }
   ],
-  "Kent Buckingham": [
-    {
-      "name": "Berlin Packaging",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Crown Packaging",
-      "engaged": true,
-      "last_activity": "2026-11-12"
-    },
-    {
-      "name": "General Dynamics Ordnance and Tactical Systems",
-      "engaged": true,
-      "last_activity": "2024-03-06"
-    },
-    {
-      "name": "Graham Packaging Co",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Harley-Davidson Inc (VEN Z2961)",
-      "engaged": true,
-      "last_activity": "2026-02-13"
-    },
-    {
-      "name": "Honeywell",
-      "engaged": true,
-      "last_activity": "2024-07-11"
-    },
-    {
-      "name": "JLG",
-      "engaged": true,
-      "last_activity": "2026-11-19"
-    },
-    {
-      "name": "New Holland Agriculture",
-      "engaged": true,
-      "last_activity": "2026-11-06"
-    },
-    {
-      "name": "Packaging Corp of America",
-      "engaged": true,
-      "last_activity": "2026-11-12"
-    },
-    {
-      "name": "Stephen Gould Corporation",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Uline",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Veritiv - Wi",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Veritiv Operating Co. (Unisource)",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Volvo Construction Equipment",
-      "engaged": true,
-      "last_activity": "2026-11-19"
-    }
+  Kent: [
+    { name: 'Berlin Packaging', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Crown Packaging', engaged: true, last_activity: '2026-11-12' },
+    { name: 'General Dynamics Ordnance and Tactical Systems', engaged: false, last_activity: '2024-03-06' },
+    { name: 'Graham Packaging Co', engaged: true, last_activity: '2026-12-09' },
+    { name: 'Harley-Davidson Inc (VEN Z2961)', engaged: false, last_activity: '2026-02-13' },
+    { name: 'Honeywell', engaged: false, last_activity: '2024-07-11' },
+    { name: 'J.L. Clark', engaged: true, last_activity: '2026-11-19' },
+    { name: 'JLG', engaged: true, last_activity: '2026-11-19' },
+    { name: 'New Holland Agriculture', engaged: true, last_activity: '2026-11-06' },
+    { name: 'Packaging Corp of America', engaged: true, last_activity: '2026-11-12' },
+    { name: 'Stephen Gould Corporation', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Uline', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Veritiv - Wi', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Veritiv Operating Co. (Unisource)', engaged: true, last_activity: '2026-12-09' },
+    { name: 'Volvo Construction Equipment', engaged: true, last_activity: '2026-11-19' }
   ],
-  "Mariano Lobos": [
-    {
-      "name": "Ab Inbev Mexico",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Borg Warner",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Danone",
-      "engaged": true,
-      "last_activity": "2026-12-02"
-    },
-    {
-      "name": "DeRemate.com de Mexico S. de R.L. de C.V.",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "Diageo",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Envases Universales Mexico",
-      "engaged": true,
-      "last_activity": "2024-08-01"
-    },
-    {
-      "name": "FAURECIA SISTEMAS AUTOMOTRICES DE MEXICO",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "FORM",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Forvia Automotive Seating MX",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Forvia Automotive Seating MX Trienda",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Gruma",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "GRUPO BIMBO",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Grupo Bocar",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Grupo Herdez",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Grupo Lala",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Grupo Lala Mexico",
-      "engaged": true,
-      "last_activity": "2026-10-27"
-    },
-    {
-      "name": "Heineken Mexico - Sub 31",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Hitachi Astemo Queretaro",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Thyssenkrupp Multi Tracks",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Vitro Mexico",
-      "engaged": true,
-      "last_activity": "2025-05-20"
-    }
+  Mariano: [
+    { name: 'Ab Inbev Mexico', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Borg Warner', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Danone', engaged: true, last_activity: '2026-12-15' },
+    { name: 'DeRemate.com de Mexico S. de R.L. de C.V.', engaged: true, last_activity: '2026-12-18' },
+    { name: 'Diageo', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Envases Universales Mexico', engaged: false, last_activity: '2024-08-01' },
+    { name: 'FAURECIA SISTEMAS AUTOMOTRICES DE MEXICO', engaged: true, last_activity: '2026-12-14' },
+    { name: 'FORM', engaged: true, last_activity: '2026-12-18' },
+    { name: 'Forvia Automotive Seating MX', engaged: true, last_activity: '2026-12-14' },
+    { name: 'Forvia Automotive Seating MX Trienda', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Gruma', engaged: true, last_activity: '2026-11-25' },
+    { name: 'GRUPO BIMBO', engaged: true, last_activity: '2026-12-03' },
+    { name: 'Grupo Bocar', engaged: true, last_activity: '2026-12-18' },
+    { name: 'Grupo Herdez', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Grupo Lala', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Grupo Lala Mexico', engaged: true, last_activity: '2026-10-27' },
+    { name: 'Heineken Mexico - Sub 31', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Hitachi Astemo Queretaro', engaged: true, last_activity: '2026-11-25' },
+    { name: 'SMP Automotive Systems Mexico', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Thyssenkrupp Multi Tracks', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Vitro Mexico', engaged: false, last_activity: '2025-05-20' }
   ],
-  "Matt Olsen": [
-    {
-      "name": "Adient",
-      "engaged": true,
-      "last_activity": "2026-11-04"
-    },
-    {
-      "name": "Brose Quer\u00e9taro S.A. de C.V.",
-      "engaged": true,
-      "last_activity": "2026-09-02"
-    },
-    {
-      "name": "CIE Automotive",
-      "engaged": true,
-      "last_activity": "2024-05-06"
-    },
-    {
-      "name": "Connor Metal Stamping de M\u00e9xico",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "ElringKlinger",
-      "engaged": true,
-      "last_activity": "2026-09-16"
-    },
-    {
-      "name": "Hiho Wheel Mexico - SUB 31",
-      "engaged": true,
-      "last_activity": "2026-12-01"
-    },
-    {
-      "name": "Hyundai Motor North America",
-      "engaged": true,
-      "last_activity": "2026-10-27"
-    },
-    {
-      "name": "JATCO M\u00e9xico, SA de CV",
-      "engaged": true,
-      "last_activity": "2026-10-29"
-    },
-    {
-      "name": "KIA Georgia, Inc.",
-      "engaged": true,
-      "last_activity": "2026-10-05"
-    },
-    {
-      "name": "Kyoho Toyotsu- Stampings",
-      "engaged": true,
-      "last_activity": "2025-09-05"
-    },
-    {
-      "name": "LG Energy Solution",
-      "engaged": true,
-      "last_activity": "2025-03-06"
-    },
-    {
-      "name": "Lucid Motors - P3",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Microvast Inc",
-      "engaged": true,
-      "last_activity": "2023-07-24"
-    },
-    {
-      "name": "Mobis North America",
-      "engaged": true,
-      "last_activity": "2026-09-29"
-    },
-    {
-      "name": "Moment Energy",
-      "engaged": true,
-      "last_activity": "2026-11-03"
-    },
-    {
-      "name": "Motherson",
-      "engaged": true,
-      "last_activity": "2025-01-23"
-    },
-    {
-      "name": "Motherson Puebla",
-      "engaged": true,
-      "last_activity": "2026-09-04"
-    },
-    {
-      "name": "Oshkosh Corporation",
-      "engaged": true,
-      "last_activity": "2026-10-21"
-    },
-    {
-      "name": "Panasonic Battery",
-      "engaged": true,
-      "last_activity": "2025-01-26"
-    },
-    {
-      "name": "Prime Wheel 31",
-      "engaged": true,
-      "last_activity": "2026-07-20"
-    },
-    {
-      "name": "Proterra",
-      "engaged": true,
-      "last_activity": "2024-08-07"
-    },
-    {
-      "name": "Rassini",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Redwood Materials",
-      "engaged": true,
-      "last_activity": "2027-02-01"
-    },
-    {
-      "name": "RIVIAN P3",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Robert Bosch Mexico Sistemas S.A. De C.V.",
-      "engaged": true,
-      "last_activity": "2026-10-13"
-    },
-    {
-      "name": "SK Battery America, Inc.",
-      "engaged": true,
-      "last_activity": "2026-11-30"
-    },
-    {
-      "name": "Spiers New Technologies Inc",
-      "engaged": true,
-      "last_activity": "2023-07-17"
-    },
-    {
-      "name": "TESLA",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Thyssenkrupp Mexico P3",
-      "engaged": true,
-      "last_activity": "2026-12-01"
-    },
-    {
-      "name": "Thyssenkrupp Mexico Sub 31",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "TREMEC",
-      "engaged": true,
-      "last_activity": "2026-11-24"
-    },
-    {
-      "name": "Volkswagen de M\u00e9xico, SA de CV",
-      "engaged": true,
-      "last_activity": "2026-07-26"
-    }
+  Matt: [
+    { name: 'Adient', engaged: true, last_activity: '2026-11-04' },
+    { name: 'Brose Queretaro S.A. de C.V.', engaged: true, last_activity: '2026-12-10' },
+    { name: 'CIE Automotive', engaged: false, last_activity: '2024-05-06' },
+    { name: 'Connor Metal Stamping de Mexico', engaged: false, last_activity: null },
+    { name: 'ElringKlinger', engaged: true, last_activity: '2026-12-10' },
+    { name: 'Hiho Wheel Mexico - SUB 31', engaged: true, last_activity: '2026-12-01' },
+    { name: 'Hyundai Motor North America', engaged: true, last_activity: '2026-10-27' },
+    { name: 'JATCO Mexico, SA de CV', engaged: true, last_activity: '2026-10-29' },
+    { name: 'KIA Georgia, Inc.', engaged: true, last_activity: '2026-10-05' },
+    { name: 'Kyoho Toyotsu- Stampings', engaged: false, last_activity: '2025-09-05' },
+    { name: 'LG Energy Solution', engaged: false, last_activity: '2025-03-06' },
+    { name: 'Lucid Motors - P3', engaged: true, last_activity: '2026-12-18' },
+    { name: 'Microvast Inc', engaged: false, last_activity: '2023-07-24' },
+    { name: 'Mobis North America', engaged: true, last_activity: '2026-09-29' },
+    { name: 'Moment Energy', engaged: true, last_activity: '2026-11-03' },
+    { name: 'Motherson', engaged: true, last_activity: '2026-12-15' },
+    { name: 'Motherson Puebla', engaged: true, last_activity: '2026-09-04' },
+    { name: 'Oshkosh Corporation', engaged: true, last_activity: '2026-10-21' },
+    { name: 'Panasonic Battery', engaged: false, last_activity: '2025-01-26' },
+    { name: 'Prime Wheel 31', engaged: true, last_activity: '2026-07-20' },
+    { name: 'Proterra', engaged: false, last_activity: '2024-08-07' },
+    { name: 'Rassini', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Redwood Materials', engaged: true, last_activity: '2027-02-01' },
+    { name: 'RIVIAN P3', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Robert Bosch Mexico Sistemas S.A. De C.V.', engaged: true, last_activity: '2026-12-10' },
+    { name: 'SK Battery America, Inc.', engaged: true, last_activity: '2026-11-30' },
+    { name: 'Spiers New Technologies Inc', engaged: false, last_activity: '2023-07-17' },
+    { name: 'TESLA', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Thyssenkrupp Mexico P3', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Thyssenkrupp Mexico Sub 31', engaged: true, last_activity: '2026-12-21' },
+    { name: 'TREMEC', engaged: true, last_activity: '2026-11-24' },
+    { name: 'Volkswagen de Mexico, SA de CV', engaged: true, last_activity: '2026-12-10' }
   ],
-  "Rebecca Krueger": [
-    {
-      "name": "Benteler - P3",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    },
-    {
-      "name": "Bmw Manufacturing, Llc",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    },
-    {
-      "name": "Clarios, LLC",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Cummins Inc.",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "Daimler Purchasing",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Dana Inc.",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    },
-    {
-      "name": "Fixx Energy, LLC (AESC)",
-      "engaged": true,
-      "last_activity": "2026-11-11"
-    },
-    {
-      "name": "Flex-N-Gate",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Form Energy",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    },
-    {
-      "name": "Honda Development and Manufacturing of America, LLC",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "Jtekt",
-      "engaged": true,
-      "last_activity": "2025-01-06"
-    },
-    {
-      "name": "Lear Corporation",
-      "engaged": true,
-      "last_activity": "2026-12-07"
-    },
-    {
-      "name": "Linamar",
-      "engaged": true,
-      "last_activity": "2026-10-13"
-    },
-    {
-      "name": "Magna Powertrain USA",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "Mazda North American Operations",
-      "engaged": true,
-      "last_activity": "2026-02-13"
-    },
-    {
-      "name": "Mercedes-Benz USA",
-      "engaged": true,
-      "last_activity": "2025-03-03"
-    },
-    {
-      "name": "Meritor",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "PackIQ - P3",
-      "engaged": true,
-      "last_activity": "2026-12-04"
-    },
-    {
-      "name": "Scout Motors - P3",
-      "engaged": true,
-      "last_activity": "2026-10-21"
-    },
-    {
-      "name": "Subaru Of Indiana Automotive",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    },
-    {
-      "name": "Takeda",
-      "engaged": true,
-      "last_activity": "2026-06-03"
-    },
-    {
-      "name": "Toyota Boshoku",
-      "engaged": true,
-      "last_activity": "2026-02-06"
-    },
-    {
-      "name": "Toyota Motor Manufacturing Kentucky",
-      "engaged": true,
-      "last_activity": "2026-11-23"
-    },
-    {
-      "name": "Volkswagen Group of America",
-      "engaged": true,
-      "last_activity": "2026-10-12"
-    },
-    {
-      "name": "Volvo Car USA",
-      "engaged": true,
-      "last_activity": "2026-12-03"
-    },
-    {
-      "name": "VOLVO TRUCK P3 A4",
-      "engaged": true,
-      "last_activity": "2024-07-30"
-    },
-    {
-      "name": "Yanfeng International",
-      "engaged": true,
-      "last_activity": "2026-12-06"
-    }
+  Rebecca: [
+    { name: 'Benteler - P3', engaged: true, last_activity: '2026-12-15' },
+    { name: 'Bmw Manufacturing, Llc', engaged: true, last_activity: '2026-12-06' },
+    { name: 'Clarios, LLC', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Cummins Inc.', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Daimler Purchasing', engaged: true, last_activity: '2026-12-21' },
+    { name: 'Dana Inc.', engaged: true, last_activity: '2026-12-06' },
+    { name: 'Fixx Energy, LLC (AESC)', engaged: true, last_activity: '2026-11-11' },
+    { name: 'Flex-N-Gate', engaged: true, last_activity: '2026-12-03' },
+    { name: 'Form Energy', engaged: true, last_activity: '2026-12-06' },
+    { name: 'Honda Development and Manufacturing of America, LLC', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Jtekt', engaged: false, last_activity: '2025-01-06' },
+    { name: 'Lear Corporation', engaged: true, last_activity: '2026-12-14' },
+    { name: 'Linamar', engaged: true, last_activity: '2026-10-13' },
+    { name: 'Magna Powertrain USA', engaged: true, last_activity: '2026-12-03' },
+    { name: 'Mazda North American Operations', engaged: false, last_activity: '2026-02-13' },
+    { name: 'Mercedes-Benz USA', engaged: false, last_activity: '2025-03-03' },
+    { name: 'Meritor', engaged: true, last_activity: '2026-12-14' },
+    { name: 'PackIQ - P3', engaged: true, last_activity: '2026-12-17' },
+    { name: 'Scout Motors - P3', engaged: true, last_activity: '2026-10-21' },
+    { name: 'Subaru Of Indiana Automotive', engaged: true, last_activity: '2026-12-06' },
+    { name: 'Takeda', engaged: true, last_activity: '2026-06-03' },
+    { name: 'Toyota Boshoku', engaged: false, last_activity: '2026-02-06' },
+    { name: 'Toyota Motor Manufacturing Kentucky', engaged: true, last_activity: '2026-12-10' },
+    { name: 'Volkswagen Group of America', engaged: true, last_activity: '2026-10-12' },
+    { name: 'Volvo Car USA', engaged: true, last_activity: '2026-12-08' },
+    { name: 'VOLVO TRUCK P3 A4', engaged: false, last_activity: '2024-07-30' },
+    { name: 'Yanfeng International', engaged: true, last_activity: '2026-12-06' }
   ],
-  "Vonn McQuiston": [
-    {
-      "name": "Ace Hardware Corporation",
-      "engaged": true,
-      "last_activity": "2026-11-09"
-    },
-    {
-      "name": "CoreCivic",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Fema Corporation",
-      "engaged": true,
-      "last_activity": "2024-06-28"
-    },
-    {
-      "name": "Mustang Extreme Environmental Services",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Sanmina Corporation",
-      "engaged": true,
-      "last_activity": "2026-11-03"
-    },
-    {
-      "name": "Sunbelt Rentals - Chicago",
-      "engaged": true,
-      "last_activity": "2026-11-09"
-    },
-    {
-      "name": "Texas Disposal Systems",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "United Rentals",
-      "engaged": true,
-      "last_activity": "2026-11-25"
-    },
-    {
-      "name": "Waste Connections",
-      "engaged": true,
-      "last_activity": "2024-11-19"
-    },
-    {
-      "name": "Waste Connections-Iowa Park, TX",
-      "engaged": false,
-      "last_activity": null
-    },
-    {
-      "name": "Waste Connections-Pflugerville",
-      "engaged": true,
-      "last_activity": "2026-10-02"
-    }
-  ]
-};
-
-export const FINDINGS = [
-  {"sev":"HIGH","rep":"Eric Cin","finding":"Eric Cin: Last active Dec 1 (7d). 5/6 = 83.3% — FCA USA still never contacted. Pipeline $29.6M with 12 opps. Activity count: 1 YTD — critically low.","action":"Contact FCA USA immediately. Ford P736 Drop-In $9.6M — advance from Design. Activity logging critical."},
-  {"sev":"HIGH","rep":"Vonn McQuiston","finding":"Vonn McQuiston: Last active Nov 25 (12d). 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M. 9/11 = 81.8% — Mustang Extreme and Waste Connections-Iowa Park never contacted. EMW Roll Off Lid $3M Production Tool due Dec 18. Pipeline $116.9M.","action":"12 days without activity. Contact Iowa Park and Mustang Extreme this week. EMW Roll Off Lid $3M closes Dec 18."},
-  {"sev":"POSITIVE","rep":"Jack Subel","finding":"Jack Subel: Last active Dec 7 (1d). 11/12 = 91.7% — Kubota (1 of 2 records) never contacted. SLB Lifting Skids close extended to Jan 29. SLB WBT $24M BC past due Dec 1. Pipeline $52.2M with 8 opps.","action":"SLB WBT $24M past due Dec 1 — confirm status. Contact Kubota record 1."},
-  {"sev":"POSITIVE","rep":"Jake Heinecke","finding":"Jake Heinecke: Last active Dec 7 (1d). 27/30 = 90% — Goodwill, Petco, Tyson Foods HQ never contacted. +Food Lion Network $32.5M RFI (new this week). TJXX DC6 $4.9M Quote due Dec 11. Pipeline $53.9M with 23 opps.","action":"TJXX DC6 $4.9M closes Dec 11. Food Lion $32.5M — qualify this week. Contact Goodwill, Petco, Tyson Foods HQ."},
-  {"sev":"POSITIVE","rep":"Kent Buckingham","finding":"Kent Buckingham: Last active Dec 7 (1d). 14/14 = 100%. Nordstrom $719.8K due Dec 30. Stephen Gould $20K and Schutz IBC $25K due Dec 20. Pipeline $1.6M.","action":"Nordstrom $719.8K due Dec 30 — confirm order. Schutz $25K and Stephen Gould $20K due Dec 20."},
-  {"sev":"POSITIVE","rep":"Mariano Lobos","finding":"Mariano Lobos: Last active Dec 4 (4d). 20/20 = 100%. FORM TRAYS $627.9K Production Tool due Jan 31. HIPERPACK Thermo Sleeves $1.44M Prototype due Dec 31. Pipeline $4.4M with 10 opps.","action":"FORM TRAYS $627.9K — confirm delivery timeline. HIPERPACK $1.44M — advance from Prototype."},
-  {"sev":"POSITIVE","rep":"Matt Olsen","finding":"Matt Olsen: Last active Dec 7 (1d). 31/32 = 96.9% — Connor Metal Stamping never contacted. PC 18in Wheel Pack $85K CLOSED LOST this week. PCS Tesla reduced to $335.9K. +RFQ 104763 Pyro Cover new Concept. Pipeline $4.6M with 13 opps.","action":"Contact Connor Metal Stamping. PCS Tesla $335.9K due Dec 4 — confirm outcome. JATCO 45x48 $206K due Dec 31."},
-  {"sev":"POSITIVE","rep":"Rebecca Krueger","finding":"Rebecca Krueger: Last active Dec 7 (1d). 27/27 = 100%. Accuride $3.035M Quote due Dec 18. +XJ4 Crankshaft Tray $75K CLOSED LOST (not set up for RFID/kitting). +2 new opps this week. Pipeline $25.2M with 52 opps.","action":"Accuride $3.035M closes Dec 18 — highest priority. SR200608 Prototype still open — advance to Quote."}
-];
-export const CHANGES = [
-  ["All Reps","Report Date","December 1, 2026","December 7, 2026","Weekly update — 165 opps from live Salesforce pull","pos"],
-  ["Jake Heinecke","Food Lion Network GS GMA Pallet","Not in pipeline","$32.5M RFI","New opp added this week — Food Lion Delhaize","pos"],
-  ["Matt Olsen","PC 18in Wheel Pack","$85K Quote","CLOSED LOST","Customer non-responsive — 12/2/26","neg"],
-  ["Matt Olsen","PCS Tesla Tray (reorder 2)","$612K Quote","$335.9K Quote","Amount reduced","neg"],
-  ["Matt Olsen","RFQ 104763 NE-42 Pyro Cover","Not in pipeline","$1 Concept","New TESLA opp added","pos"],
-  ["Rebecca Krueger","XJ4 Crankshaft Tray","$75K active","CLOSED LOST","RFID/kitting not viable for KFI — 12/4/26","neg"],
-  ["Rebecca Krueger","Mahle Medium WIP Piston Tray Reorder","Not in pipeline","$15K Quote","New opp added","pos"],
-  ["Rebecca Krueger","Rocker Arm Trays","Not in pipeline","$50K Business Case","New — Everest Packaging","pos"],
-  ["Jack Subel","SLB Lifting Skids PNLSK & PNSCF","Close date Nov 30","Close date Jan 29, 2027","Close date extended","pos"],
-  ["Vonn McQuiston","Patheon 48x40 BP with Radiation Sleeves","Not in pipeline","$150K Business Case","New opp added","pos"],
-  ["Jake Heinecke","Tyson Foods (HQ - Springdale, AR)","Engaged","NEVER CONTACTED","LastActivityDate now null in SF","neg"]
-]
-export const TOP_ACCOUNTS = {};
-
-export const RECENT_ACTIVITIES = {
-  "Matt Olsen": [
-    {
-      "date": "2026-11-23",
-      "subject": "Call - Voicemail",
-      "account": "RIVIAN P3",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Connected",
-      "account": "Redwood Materials",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Connected",
-      "account": "TESLA",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Voicemail",
-      "account": "TESLA",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Voicemail",
-      "account": "RIVIAN P3",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Connected",
-      "account": "Redwood Materials",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "Call - Connected",
-      "account": "RIVIAN P3",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-16",
-      "subject": "Call",
-      "account": "TESLA",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-11",
-      "subject": "Call - Voicemail",
-      "account": "TESLA",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-10",
-      "subject": "Call - Connected",
-      "account": "Hiho Wheel Mexico - SUB 31",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call - Connected",
-      "account": "Moment Energy",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call - Connected",
-      "account": "RIVIAN P3",
-      "type": "Call"
-    }
-  ],
-  "Kent Buckingham": [
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "JLG",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "Etemco",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "J.L. Clark",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "Packaging Corporation of America",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "Graham Packaging Co",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-19",
-      "subject": "In-Person Meeting",
-      "account": "Volvo Construction Equipment",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-12",
-      "subject": "Call",
-      "account": "Crown Packaging",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-12",
-      "subject": "Call",
-      "account": "Etemco",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-12",
-      "subject": "In-Person Meeting",
-      "account": "Packaging Corp of America",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-12",
-      "subject": "Call",
-      "account": "Graham Packaging Co",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Berlin Packaging",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-06",
-      "subject": "In-Person Meeting",
-      "account": "Packaging Corporation of America",
-      "type": "Call"
-    }
-  ],
-  "Vonn McQuiston": [
-    {
-      "date": "2026-11-10",
-      "subject": "Call",
-      "account": "American Woodmark Corp",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Rehrig Pacific Company",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Environmental Metal Works",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Westlake",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Ace Hardware Corporation",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Sunbelt Rentals - Chicago",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "General Mills",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-09",
-      "subject": "Call",
-      "account": "Burns and McDonnell",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call",
-      "account": "Environmental Metal Works",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call",
-      "account": "United Rentals",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call",
-      "account": "Sanmina Corporation",
-      "type": "Call"
-    },
-    {
-      "date": "2026-11-03",
-      "subject": "Call",
-      "account": "Rehrig Pacific Company",
-      "type": "Call"
-    }
-  ],
-  "Jake Heinecke": [
-    {
-      "date": "2026-11-23",
-      "subject": "Email: Niagara Pallet Review",
-      "account": "Niagara Bottling (HQ - Diamond Bar, CA)",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Email: Aldi TRDA Update - Jefferson",
-      "account": "Aldi - HQ",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Email: CHEP Spec Pallet",
-      "account": "CHEP (HQ - Orlando, FL)",
-      "type": "Email"
-    },
-    {
-      "date": "2026-09-28",
-      "subject": "Call",
-      "account": "TJX - Canada",
-      "type": "Call"
-    },
-    {
-      "date": "2026-09-28",
-      "subject": "Call",
-      "account": "Anheuser-Busch InBev",
-      "type": "Call"
-    },
-    {
-      "date": "2026-09-21",
-      "subject": "Call",
-      "account": "TJX Companies",
-      "type": "Call"
-    },
-    {
-      "date": "2026-09-18",
-      "subject": "Call",
-      "account": "Anheuser-Busch InBev",
-      "type": "Call"
-    },
-    {
-      "date": "2026-09-18",
-      "subject": "Call",
-      "account": "Crown Cork & Seal",
-      "type": "Call"
-    },
-    {
-      "date": "2026-09-18",
-      "subject": "Call",
-      "account": "Crown Cork & Seal",
-      "type": "Call"
-    }
-  ],
-  "Rebecca Krueger": [
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Daimler Purchasing",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Lear Corporation",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Honda Development and Manufacturing",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Meritor",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Volvo Car USA",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Toyota Motor Manufacturing Kentucky",
-      "type": "Task"
-    }
-  ],
-  "Jack Subel": [
-    {
-      "date": "2026-11-24",
-      "subject": "Activity logged",
-      "account": "Loose Plastics, Inc.",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Cameron International Corporation - SLB Group",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-20",
-      "subject": "Activity logged",
-      "account": "Satellite Industries Inc. P5",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-02",
-      "subject": "Activity logged",
-      "account": "John Deere",
-      "type": "Task"
-    }
-  ],
-  "Mariano Lobos": [
-    {
-      "date": "2026-11-23",
-      "subject": "Email: RE: AVANCE DE PROYECTO CHAROLA FORM",
-      "account": "FORM",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Email: FACTURA HIPERPACK FH 563",
-      "account": "HIPERPACK SA DE CV",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Email: RE: IndustrialPallets PO07019",
-      "account": "SODEQUIM SA DE CV",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Email: RE: Autoliv project update",
-      "account": "Autoliv Steering Wheels Mexico",
-      "type": "Email"
-    },
-    {
-      "date": "2026-11-18",
-      "subject": "Activity logged",
-      "account": "GRUPO BIMBO",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "FAURECIA SISTEMAS AUTOMOTRICES",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "Forvia Automotive Seating MX",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "FORM",
-      "type": "Task"
-    }
-  ],
-  "Eric Cin": [
-    {
-      "date": "2026-11-23",
-      "subject": "Activity logged",
-      "account": "AutoPort",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-20",
-      "subject": "Activity logged",
-      "account": "Ford Customer Service Division - FCSD",
-      "type": "Task"
-    },
-    {
-      "date": "2026-11-16",
-      "subject": "Activity logged",
-      "account": "Nissan Motor Corporation P5",
-      "type": "Task"
-    }
+  Vonn: [
+    { name: 'Ace Hardware Corporation', engaged: true, last_activity: '2026-11-09' },
+    { name: 'CoreCivic', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Fema Corporation', engaged: false, last_activity: '2024-06-28' },
+    { name: 'Mustang Extreme Environmental Services', engaged: false, last_activity: null },
+    { name: 'Nitto', engaged: true, last_activity: '2026-10-28' },
+    { name: 'Sanmina Corporation', engaged: true, last_activity: '2026-11-03' },
+    { name: 'Sunbelt Rentals - Chicago', engaged: true, last_activity: '2026-11-09' },
+    { name: 'Texas Disposal Systems', engaged: true, last_activity: '2026-11-25' },
+    { name: 'United Rentals', engaged: true, last_activity: '2026-11-25' },
+    { name: 'Waste Connections', engaged: true, last_activity: '2024-11-19' },
+    { name: 'Waste Connections-Iowa Park, TX', engaged: false, last_activity: null },
+    { name: 'Waste Connections-Pflugerville', engaged: true, last_activity: '2026-10-02' }
   ]
 }
+
+export const ALL_OPPS = [
+  { rep: 'Eric', account: 'FCA USA', name: 'RT_Stellantis R4P Rampage - Bed Protection', stage: 'Business Case', amount: 10000000, close: '2028-03-27', is_target: true },
+  { rep: 'Eric', account: 'Ford Customer Service Division - FCSD', name: 'Ford P736 F-150 - Drop-In Bed Protection', stage: 'Design', amount: 9596772, close: '2028-06-05', is_target: true },
+  { rep: 'Eric', account: 'Ford Customer Service Division - FCSD', name: 'Ford P736 F-150 - Rear Wheel Well Liner', stage: 'Business Case', amount: 3000000, close: '2028-06-05', is_target: true },
+  { rep: 'Eric', account: 'Nissan Motor Corporation P5', name: 'Nissan H60E NA Frontier - Bed Protection', stage: 'Request for Information', amount: 1950000, close: '2028-12-31', is_target: true },
+  { rep: 'Eric', account: 'Ford Customer Service Division - FCSD', name: 'Ford P736 F-150 - Front Wheel Well Liner', stage: 'Business Case', amount: 1500000, close: '2028-06-05', is_target: true },
+  { rep: 'Eric', account: 'Scout Motors', name: 'Scout SM517 PUP - Accessories', stage: 'Request for Information', amount: 1000000, close: '2028-12-31', is_target: true },
+  { rep: 'Eric', account: 'RealTruck', name: 'RT_MOBIS Hyundai TE1 Ioniq - Bed Slide', stage: 'Business Case', amount: 950400, close: '2029-09-15', is_target: true },
+  { rep: 'Eric', account: 'Nissan Mexicana SA DE CV', name: 'Nissan H60E Frontier - Drop-In Bed Protection', stage: 'Prototype', amount: 592750, close: '2027-09-27', is_target: true },
+  { rep: 'Eric', account: 'RealTruck', name: 'RT_Nissan H60A Novara - Bedliner', stage: 'Business Case', amount: 346700, close: '2027-10-29', is_target: true },
+  { rep: 'Eric', account: 'RealTruck', name: 'Ford P702 P736 F-150 Raptor - Rear Wheel Well Liner', stage: 'Business Case', amount: 300000, close: '2028-06-05', is_target: true },
+  { rep: 'Eric', account: 'RealTruck', name: 'Ford P702 P736 F-150 Raptor - Front Wheel Well Liner', stage: 'Business Case', amount: 200000, close: '2028-06-05', is_target: true },
+  { rep: 'Eric', account: 'FCA USA', name: 'RT_Stellantis R7P Dakota - Bed Protection', stage: 'Business Case', amount: 200000, close: '2028-02-01', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB - Wire Basket Trays (WBT)', stage: 'Business Case', amount: 24000000, close: '2026-12-01', is_target: true },
+  { rep: 'Jack', account: 'Satellite Industries Inc. P5', name: 'Satellite / Next-Gen Toilet', stage: 'Design', amount: 20000000, close: '2026-12-31', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB - Tribeca', stage: 'Business Case', amount: 15000000, close: '2027-09-01', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB Lifting Skids PNLSK & PNSCF', stage: 'Concept', amount: 5821416, close: '2027-01-29', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB - Freebird', stage: 'Business Case', amount: 1000000, close: '2026-12-01', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB - gCUB', stage: 'Business Case', amount: 1000000, close: '2026-12-01', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB 5GB-02-251 & 252', stage: 'Business Case', amount: 380000, close: '2026-12-04', is_target: true },
+  { rep: 'Jack', account: 'Cameron International Corporation - SLB Group', name: 'SLB - Crimson', stage: 'Business Case', amount: 200000, close: '2027-02-15', is_target: true },
+  { rep: 'Jake', account: 'Food Lion - Delhaize Inc HQ', name: 'Food Lion Network GS GMA Pallet', stage: 'Request for Information', amount: 32500000, close: '2027-06-04', is_target: false },
+  { rep: 'Jake', account: 'TJX Companies', name: 'TJXX DC6 Tall Lip', stage: 'Quote', amount: 4920000, close: '2026-12-11', is_target: true },
+  { rep: 'Jake', account: 'TriEnda Holdings', name: 'AdaptaPak DC6 Sleeve Insert/Lid', stage: 'Prototype', amount: 4000000, close: '2026-12-31', is_target: false },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'WIP 17oz CSD Bottle Tray', stage: 'Business Case', amount: 3000000, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Target HQ', name: 'Target HQ DC6 Pallet', stage: 'Request for Information', amount: 2500000, close: '2027-02-26', is_target: true },
+  { rep: 'Jake', account: 'Mytra AI', name: 'Mytra Warehouse Cell Tray', stage: 'Concept', amount: 2000000, close: '2027-01-29', is_target: false },
+  { rep: 'Jake', account: 'TriEnda Holdings', name: 'DC6 Automation Pallet', stage: 'Business Case', amount: 1000000, close: '2026-12-11', is_target: false },
+  { rep: 'Jake', account: 'TJX - Canada', name: 'DC6 TJX Pallet', stage: 'Testing', amount: 900000, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'Niagara - 20oz Body Armor / 20oz Powerade Wip Tray', stage: 'Concept', amount: 713502, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'Niagara - 12oz V3F Tray ReOrder', stage: 'Quote', amount: 633490, close: '2027-01-08', is_target: true },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'Niagara - 22oz Square bottle WIP tray', stage: 'Business Case', amount: 348000, close: '2027-01-08', is_target: true },
+  { rep: 'Jake', account: 'Agropur', name: 'Bulkhead Spacer - Agropur', stage: 'QEC', amount: 300000, close: '2026-12-11', is_target: false },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'Niagara - NHF 16oz/12oz WIP Tray', stage: 'Business Case', amount: 300000, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Niagara Bottling (HQ - Diamond Bar, CA)', name: 'Niagara - THF 20oz Wip Tray', stage: 'Business Case', amount: 300000, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Swire Coca Cola USA', name: 'Swire Coca Cola - Bulkhead Spacers / Void Panels', stage: 'Request for Sample', amount: 200000, close: '2027-01-22', is_target: false },
+  { rep: 'Jake', account: 'Aldi - HQ', name: 'AdaptaPak with Casters', stage: 'Business Case', amount: 200000, close: '2027-01-01', is_target: true },
+  { rep: 'Jake', account: 'Goodwill Colorado', name: 'Goodwill Colorado - BigPak', stage: 'Business Case', amount: 132000, close: '2026-12-31', is_target: true },
+  { rep: 'Jake', account: 'Greystone', name: 'Greystone Delivery Cart', stage: 'Request for Information', amount: 100000, close: '2026-12-31', is_target: false },
+  { rep: 'Jake', account: 'Frito Lay - Texas', name: 'Frito Lays BigPak 40x48B SP', stage: 'Business Case', amount: 50000, close: '2026-12-18', is_target: false },
+  { rep: 'Jake', account: 'JM Smucker', name: 'JM Smuckers Drum Pallet Void 48x96x4', stage: 'QEC', amount: 50000, close: '2026-12-18', is_target: false },
+  { rep: 'Jake', account: 'JBS Worthington MN', name: 'JBS Tough Pallet 2 CHEP', stage: 'Concept', amount: 50000, close: '2027-01-29', is_target: true },
+  { rep: 'Jake', account: 'Harcros Chemicals Inc', name: 'Harcros Chemicals Inc - Bulkhead Spacers', stage: 'Request for Information', amount: 39000, close: '2026-12-31', is_target: false },
+  { rep: 'Jake', account: 'Ingredion - USA', name: 'Drum Pallet - Ingredion USA', stage: 'Quote', amount: 30000, close: '2026-12-31', is_target: false },
+  { rep: 'Kent', account: 'Nordstrom', name: 'Nordstrom DC1 / DC0 (One Way)', stage: 'Quote', amount: 719760, close: '2026-12-30', is_target: false },
+  { rep: 'Kent', account: 'Veritiv Operating Co. (Unisource)', name: 'BP4048D TP/TC', stage: 'QEC', amount: 348825, close: '2027-09-18', is_target: true },
+  { rep: 'Kent', account: 'Ponderosa Packaging Corp', name: 'Euro Pallet & Lid', stage: 'Business Case', amount: 180000, close: '2027-01-05', is_target: false },
+  { rep: 'Kent', account: 'Veritiv Operating Co. (Unisource)', name: 'Big Pak Corning', stage: 'Quote', amount: 110280, close: '2026-11-27', is_target: true },
+  { rep: 'Kent', account: 'Drug Plastics', name: 'Drug Plastics- 40" x 48" BP Corrugate Sleeve', stage: 'Business Case', amount: 90000, close: '2026-12-24', is_target: false },
+  { rep: 'Kent', account: 'Daikin Comfort DTTP', name: 'Metal Floor Stand', stage: 'Business Case', amount: 90000, close: '2027-09-30', is_target: false },
+  { rep: 'Kent', account: 'Schutz Container Systems', name: 'Schutz IBC', stage: 'Quote', amount: 25000, close: '2026-12-20', is_target: false },
+  { rep: 'Kent', account: 'Postal Products Unlimited, Inc', name: 'Postal Products Unltd One-Way Pallet', stage: 'Quote', amount: 24000, close: '2027-01-30', is_target: false },
+  { rep: 'Kent', account: 'Veritiv Operating Co. (Unisource)', name: 'BP40x48D TP/TC with Peanut Locks', stage: 'Business Case', amount: 20000, close: '2027-09-18', is_target: true },
+  { rep: 'Kent', account: 'Stephen Gould Corporation', name: 'Stephen Gould BP4876', stage: 'Quote', amount: 20000, close: '2026-12-20', is_target: true },
+  { rep: 'Kent', account: 'Schutz Container Systems', name: 'IBC Panels', stage: 'Quote', amount: 10000, close: '2027-01-27', is_target: false },
+  { rep: 'Kent', account: 'The Nelson Company', name: 'Load Locker', stage: 'Business Case', amount: 3099, close: '2027-10-28', is_target: false },
+  { rep: 'Mariano', account: 'HIPERPACK SA DE CV - SUB 31', name: 'PACK SETS WITH THERMO SLEEVES', stage: 'Prototype', amount: 1442736, close: '2026-12-31', is_target: false },
+  { rep: 'Mariano', account: 'FORM', name: 'TRAYS', stage: 'Production Tool', amount: 627900, close: '2027-01-31', is_target: true },
+  { rep: 'Mariano', account: 'DeRemate.com de Mexico S. de R.L. de C.V.', name: 'Woven polypropylene pallet netting for securing stacked boxes on pallets', stage: 'Quote', amount: 500000, close: '2027-06-30', is_target: true },
+  { rep: 'Mariano', account: 'Magna Powertrain De Mexico S.A. De C.V.', name: 'A2/T1 Returnable Packaging - WIP TRAYS', stage: 'Business Case', amount: 300000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'LOGISALL MEXICO', name: 'Steering Gears trays', stage: 'Business Case', amount: 200000, close: '2027-03-31', is_target: false },
+  { rep: 'Mariano', account: 'Aumovio', name: '71-V1-TRDA-Tina 1029x826x884mm-RK-081226', stage: 'Quote', amount: 200000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'Gestamp NA Division', name: 'BMW XNF G67 Door Inner & Closing Plate WIP Rack and Dunnage', stage: 'Business Case', amount: 150000, close: '2027-03-31', is_target: false },
+  { rep: 'Mariano', account: 'SMP Automotive Systems Mexico', name: '70 TRDA TRIANGULAR MIRROR BMW DUNNAGE', stage: 'Quote', amount: 130000, close: '2027-01-31', is_target: true },
+  { rep: 'Mariano', account: 'DeRemate.com de Mexico S. de R.L. de C.V.', name: '#200 AIR FREIGHT PACKS', stage: 'QEC', amount: 100000, close: '2027-03-31', is_target: true },
+  { rep: 'Mariano', account: 'MAHLE Powertrain and Charging', name: 'HONDA CVC COMPRESSOR 12276', stage: 'Quote', amount: 70000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'LOGISALL MEXICO', name: 'HEAVY DUTY 4548 BLUE STRIPE 1 SB', stage: 'Quote', amount: 62462, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: "Superior Industries Int'L", name: 'SUPERIOR 15/16 PC PALLET & TRAY', stage: 'QEC', amount: 52466, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'JABIL MEXICO - Sub 31', name: 'GS4840 6R0', stage: 'Quote', amount: 20000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'Inteva Products - MEXICO - Sub 31', name: 'Cajas + Dunnage', stage: 'Quote', amount: 10000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'Gestamp NA Division', name: 'BMW XNF G67 Liftgate Upper & Lower WIP Rack and Dunnage', stage: 'Business Case', amount: 10000, close: '2027-03-31', is_target: false },
+  { rep: 'Mariano', account: 'Inteva Products - MEXICO - Sub 31', name: 'DUNNAGE', stage: 'Quote', amount: 10000, close: '2027-01-31', is_target: false },
+  { rep: 'Mariano', account: 'DeRemate.com de Mexico S. de R.L. de C.V.', name: '#10 Black Std Sleeves + #10 Mangas Basura + #10 pallets', stage: 'Quote', amount: 5862, close: '2026-12-31', is_target: true },
+  { rep: 'Mariano', account: 'ALPLA - LIMA', name: 'DC1 4048NLT TP SQ LEGS', stage: 'Quote', amount: 2000, close: '2027-01-31', is_target: false },
+  { rep: 'Matt', account: 'TESLA', name: 'RFQ 108423 Coyote Battery Pack (revised)', stage: 'Concept', amount: 2268000, close: '2026-12-31', is_target: true },
+  { rep: 'Matt', account: 'Oshkosh Corporation', name: 'Oshkosh Battery Pack', stage: 'Concept', amount: 1955000, close: '2027-08-31', is_target: true },
+  { rep: 'Matt', account: 'Lucid Motors - P3', name: '2170 Battery Cell Pack', stage: 'Concept', amount: 720000, close: '2026-12-31', is_target: true },
+  { rep: 'Matt', account: 'RIVIAN P3', name: 'R-R7050 DU Finished Good Rack', stage: 'Concept', amount: 401315, close: '2027-01-29', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: 'PCS Tesla Tray (reorder 2)', stage: 'Quote', amount: 335908, close: '2026-12-23', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: 'RFQ 107151 Cover Bento', stage: 'Concept', amount: 322596, close: '2026-12-31', is_target: true },
+  { rep: 'Matt', account: 'Thyssenkrupp Mexico Sub 31', name: 'Thyssenkrupp Nissan P33C Steering Column', stage: 'Prototype', amount: 263484, close: '2026-12-31', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: 'Assy, Sleeve Pack, Bento MPKXL (Rebuy)', stage: 'Quote', amount: 237834, close: '2026-12-31', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: 'RFQ 104763 NE-42 Pyro Cover', stage: 'Concept', amount: 110826, close: '2026-12-23', is_target: true },
+  { rep: 'Matt', account: 'Lucid Motors - P3', name: 'P51-P90100-P55000 Stators', stage: 'Production Tool', amount: 54919, close: '2027-01-29', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: 'ETG1A81-PW3 PCH-Thermoformed Pallet/Lid (Reorder 3)', stage: 'Request for Information', amount: 50846, close: '2026-12-23', is_target: true },
+  { rep: 'Matt', account: 'Lucid Motors - P3', name: 'P51-P41840 Rotor', stage: 'Production Tool', amount: 34590, close: '2027-01-29', is_target: true },
+  { rep: 'Matt', account: 'Lucid Motors - P3', name: 'P51-P41850 Tall Rotor', stage: 'Production Tool', amount: 15403, close: '2027-01-29', is_target: true },
+  { rep: 'Matt', account: 'TESLA', name: '50 x 3.5 x 48 Crowder', stage: 'Request for Information', amount: 5000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'TESLA', name: 'MIP Eagle PV Solar Panel Pallet', stage: 'Concept', amount: 12187500, close: '2027-09-30', is_target: false },
+  { rep: 'Rebecca', account: 'Accuride Corporation', name: 'Accuride CH Wheel Pallets and Trays', stage: 'Quote', amount: 3035295, close: '2026-12-18', is_target: false },
+  { rep: 'Rebecca', account: 'PowerCo - St. Thomas Canada', name: 'VW Powerco Can Tray Pack', stage: 'Concept', amount: 2000000, close: '2027-02-26', is_target: false },
+  { rep: 'Rebecca', account: 'PackIQ - P3', name: 'SR200328 Engine Trim Cart', stage: 'Prototype', amount: 644382, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'PackIQ - P3', name: 'SR200608 Fuel Tank Rack', stage: 'Prototype', amount: 566825, close: '2026-11-30', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Ring Gear Small Tray', stage: 'Business Case', amount: 500000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Ring Gear Large Tray', stage: 'Business Case', amount: 500000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Ring Gear Medium Tray', stage: 'Business Case', amount: 500000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Sumitomo Electric Wiring Systems', name: '54" x 32" Flat Deck Pallet', stage: 'Business Case', amount: 350000, close: '2026-12-31', is_target: false },
+  { rep: 'Rebecca', account: 'PackIQ - P3', name: 'Hood Racks SR200208 & SR200319', stage: 'Business Case', amount: 350000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins DOC Module Heavy Duty Pack', stage: 'Prototype', amount: 307930, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Flex SCR End Out Pack', stage: 'Concept', amount: 300000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Toyota Motor Manufacturing Kentucky', name: '6441 TPR Cylinder Liner Tray', stage: 'Quote', amount: 275000, close: '2027-01-29', is_target: true },
+  { rep: 'Rebecca', account: 'PackIQ - P3', name: 'SR200387 TIRE SHIPPING RACK', stage: 'Business Case', amount: 270000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'REHAU', name: 'BMW Common Grille Tray Pack', stage: 'Prototype', amount: 260000, close: '2026-09-30', is_target: false },
+  { rep: 'Rebecca', account: 'Meritor', name: 'MERITOR Cummins LS Housing Tray RH / LH', stage: 'Prototype', amount: 244923, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Meritor', name: 'Cummins Pinion Tray Medium', stage: 'Business Case', amount: 200000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Takeda', name: 'Metal Pallet', stage: 'Prototype', amount: 200000, close: '2026-01-30', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins DOC Module Mid-Range Pack', stage: 'Prototype', amount: 200000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Meritor', name: 'Cummins Pinion Tray Small', stage: 'Business Case', amount: 200000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'PackIQ - P3', name: 'P4-7211 fka P4-2121 Chassis Side Fairing Rack', stage: 'Business Case', amount: 150000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Meritor', name: 'MERITOR Cummins "LO" WIP Tray RH / LH', stage: 'Design', amount: 124123, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Gear & Pinion Set Medium Dunnage', stage: 'Production Tool', amount: 120000, close: '2026-06-26', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Brake Tray 3215K2871', stage: 'Concept', amount: 120000, close: '2027-01-29', is_target: true },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Inlet Module Side Inlet Pack', stage: 'Prototype', amount: 117430, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Volvo Car USA', name: 'Volvo 800 V Compressor Pack', stage: 'Design', amount: 100000, close: '2027-01-29', is_target: true },
+  { rep: 'Rebecca', account: 'Commercial Tire Services', name: '22.5 Trays & CH20 Pallets', stage: 'Request for Information', amount: 100000, close: '2027-01-11', is_target: false },
+  { rep: 'Rebecca', account: 'LKQ Corporation', name: 'Custom Engine Pallet', stage: 'Business Case', amount: 100000, close: '2027-01-29', is_target: false },
+  { rep: 'Rebecca', account: 'Flint & Walling, Inc.', name: 'Flint & Walling - 025783 Stator Tray', stage: 'Prototype', amount: 98000, close: '2026-10-08', is_target: false },
+  { rep: 'Rebecca', account: 'Honda Development and Manufacturing of America, LLC', name: '30M 220044V (Head) 12310/12320-44V (Head Cover) Kit/Set Tray', stage: 'Business Case', amount: 75000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Gkn Driveline Newton, Llc', name: '2026 CD6R HOUSING TRAY MADISON KIPP', stage: 'Production Tool', amount: 75000, close: '2026-11-30', is_target: false },
+  { rep: 'Rebecca', account: 'International Crankshaft Inc', name: 'Hyundai 1.6L CRANKSHAFT TRAY', stage: 'Business Case', amount: 75000, close: '2027-02-26', is_target: false },
+  { rep: 'Rebecca', account: 'Magna Powertrain USA', name: 'Magna Planet Gear Set Pack', stage: 'Business Case', amount: 75000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Flex-N-Gate', name: 'DT F16 Spoiler Racks', stage: 'Business Case', amount: 75000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Flint & Walling, Inc.', name: 'Flint & Walling - 025784 Rotor Tray', stage: 'Design', amount: 70000, close: '2026-10-08', is_target: false },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Gear & Pinion Set Small Dunnage', stage: 'Production Tool', amount: 68000, close: '2026-06-26', is_target: true },
+  { rep: 'Rebecca', account: 'Flint & Walling, Inc.', name: 'Flint & Walling - 025777 Stator Tray', stage: 'Prototype', amount: 67536, close: '2026-10-31', is_target: false },
+  { rep: 'Rebecca', account: 'Flint & Walling, Inc.', name: 'Flint & Walling - XP3774 Stator Tray', stage: 'Production Tool', amount: 65000, close: '2026-10-22', is_target: false },
+  { rep: 'Rebecca', account: 'Flint & Walling, Inc.', name: 'Flint & Walling - 025778 Rotor Tray', stage: 'Production Tool', amount: 55141, close: '2026-10-31', is_target: false },
+  { rep: 'Rebecca', account: 'Honda Development and Manufacturing of America, LLC', name: '30M Pilot FR/RR Cylinder Head Cover Tray 12310/12320-44V', stage: 'Design', amount: 50000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Honda Development and Manufacturing of America, LLC', name: '30M Pilot Cylinder Head Tray 1220044V', stage: 'Business Case', amount: 50000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'Everest Packaging', name: 'Rocker Arm Trays', stage: 'Business Case', amount: 50000, close: '2027-01-29', is_target: false },
+  { rep: 'Rebecca', account: 'Gkn Driveline Newton, Llc', name: '2026 GKN CD6R GEARSET WELDMENT', stage: 'Prototype', amount: 37987, close: '2026-08-31', is_target: false },
+  { rep: 'Rebecca', account: 'Gkn Driveline Newton, Llc', name: '2026 V363 GEARSET TRAY', stage: 'Prototype', amount: 31835, close: '2026-08-31', is_target: false },
+  { rep: 'Rebecca', account: 'OP Mobility', name: 'WIP RACKS - OP MOBILITY', stage: 'Business Case', amount: 25000, close: '2026-12-31', is_target: false },
+  { rep: 'Rebecca', account: 'Cummins Inc.', name: 'Cummins Pinion Tray Large', stage: 'Business Case', amount: 20000, close: '2026-12-31', is_target: true },
+  { rep: 'Rebecca', account: 'OE Wheelworks', name: 'CH22245 Trays & CH30 Pallets', stage: 'Request for Information', amount: 20000, close: '2026-12-31', is_target: false },
+  { rep: 'Rebecca', account: 'Kongsberg Automotive', name: 'BP 4048W SP Pallet', stage: 'Quote', amount: 15000, close: '2027-01-29', is_target: false },
+  { rep: 'Rebecca', account: 'MAHLE Componentes de Motor de Mexico, S. de R.L. de C.V.', name: 'Mahle Medium WIP Piston Tray Reorder', stage: 'Quote', amount: 15000, close: '2026-12-30', is_target: false },
+  { rep: 'Vonn', account: 'United Rentals', name: 'Composite Timber Replacement Mat', stage: 'Business Case', amount: 100000000, close: '2027-06-01', is_target: true },
+  { rep: 'Vonn', account: 'United Rentals', name: 'Grounding Mat', stage: 'Business Case', amount: 2000000, close: '2026-12-28', is_target: true },
+  { rep: 'Vonn', account: 'United Rentals', name: 'Modular Floor System', stage: 'Business Case', amount: 2000000, close: '2027-01-08', is_target: true },
+  { rep: 'Vonn', account: 'United Rentals', name: 'Cam Lock/Pin Lock', stage: 'Business Case', amount: 2000000, close: '2027-01-04', is_target: true },
+  { rep: 'Vonn', account: 'Rehrig Pacific Company', name: '35G Bear Proof Lids for Residential Carts', stage: 'Business Case', amount: 1100000, close: '2027-02-04', is_target: false },
+  { rep: 'Vonn', account: 'Rehrig Pacific Company', name: '95G Bear Proof Lids for Residential Carts', stage: 'Prototype', amount: 1100000, close: '2026-12-16', is_target: false },
+  { rep: 'Vonn', account: 'Rehrig Pacific Company', name: '65G Bear Proof Lids for Residential Carts', stage: 'Business Case', amount: 1100000, close: '2027-05-14', is_target: false },
+  { rep: 'Vonn', account: 'United Rentals', name: 'Entry Mat for Construction', stage: 'Business Case', amount: 1000000, close: '2027-02-05', is_target: true },
+  { rep: 'Vonn', account: 'Westlake', name: 'Brake Clamshell Packaging', stage: 'Concept', amount: 750000, close: '2027-03-19', is_target: false },
+  { rep: 'Vonn', account: 'Environmental Metal Works', name: 'Roll Off Lid System', stage: 'Production Tool', amount: 500000, close: '2027-03-19', is_target: false },
+  { rep: 'Vonn', account: 'Premier PV', name: '4845 Panel and Harness Enclosure', stage: 'Business Case', amount: 500000, close: '2027-01-22', is_target: false },
+  { rep: 'Vonn', account: 'Apex', name: 'Apex - 40" x 48" Systems Board', stage: 'Business Case', amount: 500000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Water Industries, Inc.', name: 'Smart Ditch 24 Inch Trap - Springfield MA landfill', stage: 'Request for Information', amount: 304875, close: '2027-07-12', is_target: false },
+  { rep: 'Vonn', account: 'Getsco inc', name: 'Getsco - NC Solar Farm', stage: 'Request for Information', amount: 242555, close: '2026-12-18', is_target: false },
+  { rep: 'Vonn', account: 'Rea Magnet Wire', name: 'Cradle Tray Pack for Reels', stage: 'Production Tool', amount: 180000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Patheon by Thermo Fisher Scientific', name: '48x40 BP with Radiation Sleeves', stage: 'Business Case', amount: 150000, close: '2027-01-15', is_target: false },
+  { rep: 'Vonn', account: 'Ornua Ingredients N.A.', name: 'Cheese Tray 40x48', stage: 'Prototype', amount: 132700, close: '2026-12-18', is_target: false },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Dumpster Lids Mold #3 3641 3640 3741 3740', stage: 'Business Case', amount: 100000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Greystone', name: 'Collapsable Bulk Bin', stage: 'Business Case', amount: 100000, close: '2027-02-26', is_target: false },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Dumpster Lids Mold #5 30x30 Sliding Door', stage: 'Business Case', amount: 100000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Branded Dumpser Lids Mold #2 3648 3647 3748 3747', stage: 'Business Case', amount: 100000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Dumpster Lids Mold #4 62" & 31" LIDS', stage: 'Concept', amount: 100000, close: '2026-02-27', is_target: false },
+  { rep: 'Vonn', account: 'Nitto', name: '4848 Rackable Pallet', stage: 'Prototype', amount: 100000, close: '2027-01-22', is_target: true },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Dumpster Lids Mold #1 3658 3657 3758 3757', stage: 'Design', amount: 100000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Stearnswood Inc.', name: 'BP 35 X 55 for Tennent', stage: 'Business Case', amount: 75000, close: '2026-12-18', is_target: false },
+  { rep: 'Vonn', account: 'American Woodmark Corp', name: 'BP 48X63', stage: 'Quote', amount: 47709, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'Ruan', name: 'Void Panels and Bulk Spacers', stage: 'Request for Information', amount: 30000, close: '2026-12-18', is_target: false },
+  { rep: 'Vonn', account: 'Nestle Purina Petcare', name: 'System-4454 .300 with Steel', stage: 'Quote', amount: 30000, close: '2027-01-08', is_target: false },
+  { rep: 'Vonn', account: 'TriEnda Holdings', name: 'Safe Rest Beds', stage: 'Production Tool', amount: 25000, close: '2025-06-30', is_target: false },
+  { rep: 'Vonn', account: 'Stearnswood Inc.', name: 'BigPacks  for Tennent', stage: 'Quote', amount: 20000, close: '2026-12-18', is_target: false },
+  { rep: 'Vonn', account: 'Penda Corporation Unassigned', name: 'Duraliner Dumpster Liners 2, 3, 4, 6, and 8 Yard HDPE Full Liners', stage: 'Concept', amount: 1, close: '2026-01-16', is_target: false }
+]
+
+export const FINDINGS = [
+  { rep: 'Jack', type: 'pipeline', text: 'Jack carries $67.4M active pipeline — 100% in Top 25 Target accounts. SLB and Satellite Industries driving Q4 close activity.' },
+  { rep: 'Vonn', type: 'pipeline', text: 'Vonn has $114.5M total pipeline with $107.1M in target accounts. United Rentals Composite Timber Mat ($100M) anchors Q2 2027.' },
+  { rep: 'Rebecca', type: 'engagement', text: 'Rebecca: 27 target accounts, 22 engaged (81%). Active on Cummins, PackIQ, Honda, Meritor Dec 21. 5 never-engaged: Jtekt, Mazda, Mercedes-Benz USA, Toyota Boshoku, VOLVO TRUCK P3 A4.' },
+  { rep: 'Matt', type: 'activity', text: 'Matt active Dec 21 on TESLA and RIVIAN. 32 target accounts, 24 engaged (75%). 8 never contacted including CIE, Connor, Kyoho, LG Energy, Microvast, Panasonic, Proterra, Spiers.' },
+  { rep: 'Jake', type: 'engagement', text: 'Jake has 30 target accounts, 14 engaged (47%). 16 never contacted including Walmart, Amazon, UNFI, Tyson HQ, Loblaw, C&S Wholesale. Last activity Dec 15.' },
+  { rep: 'Kent', type: 'engagement', text: 'Kent: 15 target accounts, 12 engaged (80%). Active Dec 21 on Uline, Veritiv. Gen Dynamics, Harley-Davidson, Honeywell never contacted.' },
+  { rep: 'Mariano', type: 'engagement', text: 'Mariano: 21 Mexico target accounts, 19 engaged (90%). Active Dec 21 on SMP. Envases Universales and Vitro Mexico never contacted.' },
+  { rep: 'Eric', type: 'activity', text: 'Eric has 1 real activity YTD (Dec 21). FCA USA and Scout Motors have never been contacted. $29.6M pipeline entirely in target accounts.' },
+]
+
+export const CHANGES = [
+  { type: 'update', text: 'Dec 22 update: pulled live from Salesforce — all open opps, target accounts, activities, lost deals.' },
+  { type: 'pipeline', text: 'Jack Subel: 8 open opps, $67.4M total. SLB Wire Basket Trays ($24M) and Satellite Next-Gen Toilet ($20M) top opps.' },
+  { type: 'pipeline', text: 'Vonn McQuiston: 31 open opps, $114.5M. United Rentals Composite Timber Mat $100M remains open.' },
+  { type: 'pipeline', text: 'Rebecca Krueger: 49 open opps, $25.1M total. $6.2M in target accounts. TESLA MIP Eagle Solar Panel Pallet $12.2M top opp.' },
+  { type: 'pipeline', text: 'Jake Heinecke: 23 open opps, $54.5M total. Food Lion GS GMA Pallet $32.5M (not a target account). Target account pipe: $14.0M.' },
+  { type: 'engagement', text: 'Jake engagement at 47% (14/30 targets). 16 target accounts never contacted this year.' },
+  { type: 'target', text: 'Kent target accounts: 15 total, 12 engaged (80%). Gen Dynamics, Harley-Davidson, Honeywell never contacted.' },
+  { type: 'target', text: 'Matt Olsen: 32 target accounts, 24 engaged (75%). 8 never contacted including EV battery suppliers.' },
+]
