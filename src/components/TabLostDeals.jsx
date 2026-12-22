@@ -233,8 +233,24 @@ const LOST_2026 = [
   {month:'Nov',rep:'Matt Olsen', account:'Redwood Materials', name:'DDR Battery Pack', amount:493929, lr:'Customer Delayed', fb:'Project delayed until 2027. No update until after new year.'},
   {month:'Nov',rep:'Vonn McQuiston', account:'Innovex Inc.', name:'Innovex Mega Ditch 4250m', amount:4015372, lr:'Price', fb:'Project not going forward because of expense.'},
   {month:'Nov',rep:'Mariano Lobos', account:'FORM', name:'CBB RACKS', amount:2860624, lr:'Price', fb:'Not competitive. If customer gives chance to requote will reopen.'},
-  {month:'Nov',rep:'Rebecca Krueger', account:'PackIQ - P3', name:'Auxiliary Axle Rack SR200214', amount:90000, lr:'Price', fb:'$25k (~4.5%) too high.'},
-  {month:'Nov',rep:'Rebecca Krueger', account:'4G North America Ingenieria', name:'Automotive Steel Rack Modification', amount:30000, lr:'Below Vol/Profitability', fb:'Cannot meet December delivery date and not worth our time.'},
+  {month:'Nov',rep:'Jack Subel', account:'Cameron International Corporation - SLB Group', name:'SLB IAD669 E-House Package', amount:72000000, lr:'KFI Technical Capabilities', fb:'Package included processes and products not suited for KFI.'},
+  // Dec (closed Nov 30 onward)
+  {month:'Dec',rep:'Rebecca Krueger', account:'PackIQ - P3',                           name:'Auxiliary Axle Rack SR200214/-201',                   amount:90000,   lr:'Price',                fb:'$25k (~4.5%) too high.'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'4G North America Ingenieria',            name:'Automotive Steel Rack Modification',                  amount:30000,   lr:'Below Vol/Profitability',fb:'Cannot meet December delivery date and not worth our time. RK'},
+  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 33006681',              amount:108928,  lr:'Production Lead Time',  fb:'Customer cannot wait 6-8 weeks to ship.'},
+  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 30006675',              amount:183388,  lr:'Production Lead Time',  fb:'Customer purchased from competition - our lead time 6-8 weeks was too long.'},
+  {month:'Dec',rep:'Matt Olsen',    account:'Hiho Wheel Mexico - SUB 31',                  name:'PC 18\" Wheel Pack',                           amount:85026,  lr:'Customer Non-Responsive', fb:'12/2/26 MO: Closed opportunity. Customer is non-responsive.'},
+  {month:'Dec',rep:'Rebecca Krueger',account:'Honda Development and Manufacturing of America, LLC', name:'XJ4 Crankshaft Tray',                          amount:75000,  lr:'Below Vol/Profitability', fb:'RFID and kitting expectations not something KFI is set up for and not prepared to change for a small job. RK'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'Magna Powertrain USA', name:'Magna Stator MG2 Assembly', amount:100000, lr:'Customer Delayed', fb:'Several customer delays related to data and part changes. RK'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'PackIQ - P3', name:'MHE V280 Spar Carts', amount:10000, lr:'Price', fb:'Waiting customer feedback. RK'},
+  {month:'Dec',rep:'Matt Olsen', account:'Adient', name:'D2UC Finished Goods Containers', amount:150000, lr:'Customer Non-Responsive', fb:'12/1/26 MO: Closed. Customer is non-responsive.'},
+  {month:'Dec',rep:'Other', account:'Lamb Weston', name:'Lamb Weston-American Falls Idaho-25', amount:1538784, lr:'Contract or Terms', fb:null},
+  {month:'Dec',rep:'Matt Olsen', account:'JATCO México, SA de CV', name:'45 x 48 Pallet (REF 6119711)', amount:206460, lr:'Customer Delayed', fb:'12/14/26 MO: Closed. JATCO confirms no immediate need for these pallets citing 2026 budgeted funds have been spent. They will reconsider in Q1 2027.'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'PackIQ - P3', name:'SR200486 MD HRI HEADLINER SHIPPING RACK', amount:74440, lr:'Price', fb:'~35% higher than the winning bid'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'Gkn Driveline Newton, Llc', name:'2026 CD6R & V363 SOFT TURNED RING TRAY', amount:50000, lr:'Customer Delayed', fb:'Customer doesn\'t need these trays now. May move forward another time. RK'},
+  {month:'Dec',rep:'Rebecca Krueger', account:'Magna Powertrain USA', name:'Magna Gear Intermediate ASM', amount:75000, lr:'Customer Non-Responsive', fb:null},
+  {month:'Dec',rep:'Rebecca Krueger', account:'Magna Powertrain USA', name:'Magna Housing Bell Pack', amount:100000, lr:'Customer Non-Responsive', fb:null},
+  {month:'Dec',rep:'Kent Buckingham', account:'Flexcon Container', name:'BP4048B SP', amount:14850, lr:'Customer Non-Responsive', fb:null},
 ]
 
 const EIGHT_REPS = ["Rebecca Krueger","Matt Olsen","Geoff Petrangelo","Kent Buckingham","Vonn McQuiston","Mariano Lobos","Jake Heinecke","Jack Subel"]
@@ -275,14 +291,6 @@ const TABS = [
   { id:'accounts',  label:'Top Accounts'   },
   { id:'patterns',  label:'Win/Loss Intel' },
   { id:'deals',     label:'All Deals'      },
-  {month:'Nov',rep:'Jack Subel', account:'Cameron International Corporation - SLB Group', name:'SLB IAD669 E-House Package', amount:72000000, lr:'KFI Technical Capabilities', fb:'Package included processes and products not suited for KFI.'},
-  // Dec (closed Nov 30)
-  {month:'Dec',rep:'Rebecca Krueger', account:'PackIQ - P3',                           name:'Auxiliary Axle Rack SR200214/-201',                   amount:90000,   lr:'Price',                fb:'$25k (~4.5%) too high.'},
-  {month:'Dec',rep:'Rebecca Krueger', account:'4G North America Ingenieria',            name:'Automotive Steel Rack Modification',                  amount:30000,   lr:'Below Vol/Profitability',fb:'Cannot meet December delivery date and not worth our time. RK'},
-  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 33006681',              amount:108928,  lr:'Production Lead Time',  fb:'Customer cannot wait 6-8 weeks to ship.'},
-  {month:'Dec',rep:'Mariano Lobos',   account:'Superior Industries International',      name:'Superior PC 18in WHEELPACKS - 30006675',              amount:183388,  lr:'Production Lead Time',  fb:'Customer purchased from competition - our lead time 6-8 weeks was too long.'},
-  {month:'Dec',rep:'Matt Olsen',    account:'Hiho Wheel Mexico - SUB 31',                  name:'PC 18\" Wheel Pack',                           amount:85026,  lr:'Customer Non-Responsive', fb:'12/2/26 MO: Closed opportunity. Customer is non-responsive.'},
-  {month:'Dec',rep:'Rebecca Krueger',account:'Honda Development and Manufacturing of America, LLC', name:'XJ4 Crankshaft Tray',                          amount:75000,  lr:'Below Vol/Profitability', fb:'RFID and kitting expectations not something KFI is set up for and not prepared to change for a small job. RK'},
 ]
 
 export default function TabLostDeals() {
